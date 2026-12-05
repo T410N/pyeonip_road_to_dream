@@ -23,7 +23,9 @@ function renderReading(card, article) {
     passage.lang = 'en';
     paragraphs(passage, article.passage);
     card.append(passage);
+}
 
+function renderTranslation(card, article) {
     const translation = disclosure('한국어 해석 펼치기');
     const content = element('div', undefined, 'translation');
     paragraphs(content, article.translation);
@@ -116,11 +118,12 @@ function renderSource(card, article, store) {
 export function renderArticle(article, index, store, updateProgress) {
     const card = element('article', undefined, 'article');
     renderHeader(card, article, index);
+    renderCompletion(card, article, store, updateProgress);
     renderReading(card, article);
+    renderQuiz(card, article, index, store);
     renderVocabulary(card, article, store);
     renderGrammar(card, article);
-    renderQuiz(card, article, index, store);
-    renderCompletion(card, article, store, updateProgress);
+    renderTranslation(card, article);
     renderSource(card, article, store);
     return card;
 }

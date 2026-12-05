@@ -172,16 +172,58 @@ details[open] summary {
     margin-bottom: 12px;
 }
 
+.vocab-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.vocab-toolbar button:disabled {
+    cursor: default;
+    color: var(--muted);
+    border-color: var(--line);
+}
+
 .word {
-    display: grid;
-    grid-template-columns: 1fr 1fr auto;
-    gap: 12px;
     padding: 10px 0;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid var(--line);
 }
 
 .word:last-child {
     border: 0;
+}
+
+.word-line,
+.word-input {
+    display: grid;
+    gap: 8px;
+    align-items: center;
+}
+
+.word-line {
+    grid-template-columns: minmax(7rem, 1fr) minmax(0, 3fr);
+    overflow-wrap: anywhere;
+}
+
+.word-input {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+}
+
+.word-input button,
+.word-input input {
+    padding: 6px 10px;
+}
+
+.word-input input {
+    width: 100%;
+    min-width: 0;
+}
+
+.meaning,
+.vocab-feedback:not(:empty) {
+    margin: 6px 0 0;
+    overflow-wrap: anywhere;
 }
 
 .meaning {
@@ -237,7 +279,7 @@ textarea {
     display: flex;
     align-items: center;
     gap: 8px;
-    margin-top: 20px;
+    margin-top: 8px;
 }
 
 .empty {
@@ -283,7 +325,7 @@ a {
         color: black;
     }
 
-    .toolbar, button, .complete, dialog {
+    .toolbar, button, .word-input, .complete, dialog {
         display: none;
     }
 
@@ -294,51 +336,21 @@ a {
 
 }
 
-@media (max-width:540px) {
-    .word {
-        grid-template-columns: 1fr 1fr;
+@media (max-width: 540px) {
+    .word-line {
+        grid-template-columns: minmax(4rem, 1fr) minmax(0, 3fr);
     }
 
-    .word button {
-        grid-column: 2;
-        justify-self: start;
+    .word-input {
+        gap: 6px;
+    }
+
+    .word-input button,
+    .word-input input {
+        padding-inline: 6px;
     }
 
     .article {
         padding: 18px;
     }
-
-}
-
-
-.vocab-controls {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: end;
-    gap: 8px;
-}
-
-.vocab-controls label {
-    display: grid;
-    flex: 1 1 160px;
-    gap: 4px;
-}
-
-.vocab-controls input {
-    min-width: 0;
-}
-
-.vocab-controls button:disabled {
-    cursor: default;
-    color: var(--muted);
-    border-color: var(--line);
-}
-
-.vocab-question {
-    border-top: 1px solid var(--line);
-    padding: 12px 0;
-}
-
-.vocab-feedback {
-    margin: 6px 0 0;
 }

@@ -6,7 +6,7 @@
 - `assets/css/style.css`는 사이트 스타일과 반응형 레이아웃을 정의합니다. 독해 지문은 Times New Roman 계열, 14–15px, 줄 간격 1.6을 사용합니다.
 - `assets/js/app.js`는 시작, 검색, 날짜 필터, 백업과 아카이브 동기화를 담당합니다.
 - `assets/js/article.js`는 기사별 학습 섹션을 표시합니다.
-- `assets/js/vocabulary.js`는 뜻 보기, 어휘 시험과 오답 노트를 표시합니다. `assets/js/vocab-grading.js`는 답을 정규화하고 채점합니다.
+- `assets/js/vocabulary.js`는 어휘 행의 뜻 보기, 입력 채점과 오답 필터를 표시합니다. `assets/js/vocab-grading.js`는 답을 정규화하고 채점합니다.
 - `assets/js/store.js`는 기존 `daily-briefing-v1` 저장소의 데이터 검증, 로딩과 병합을 담당합니다.
 - `assets/js/archive.js`는 날짜별 JSON을 읽고 날짜 일부를 읽지 못해도 나머지를 불러옵니다.
 - `assets/js/dom.js`는 공통 DOM 생성, URL 검사와 클립보드 기능을 제공합니다.
