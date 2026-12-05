@@ -1,44 +1,28 @@
-# Road to Dream — 유지보수 안내
+# Road to Dream 유지보수 안내
 
-기존 GitHub Pages 사이트를 위한 교체 패키지입니다. `data/`는 포함하지 않으므로 기존 기사 데이터와 매일 생성되는 JSON 파일을 덮어쓰지 않습니다.
+## 프론트엔드
 
-## 구조
+- `index.html`은 페이지 구조와 가져오기 대화상자입니다.
+- `assets/css/style.css`는 사이트 스타일과 반응형 레이아웃을 정의합니다. 독해 지문은 Times New Roman 계열, 14–15px, 줄 간격 1.6을 사용합니다.
+- `assets/js/app.js`는 시작, 검색, 날짜 필터, 백업과 아카이브 동기화를 담당합니다.
+- `assets/js/article.js`는 기사별 학습 섹션을 표시합니다.
+- `assets/js/store.js`는 기존 `daily-briefing-v1` 저장소의 데이터 검증, 로딩과 병합을 담당합니다.
+- `assets/js/archive.js`는 날짜별 JSON을 읽고 날짜 일부를 읽지 못해도 나머지를 불러옵니다.
+- `assets/js/dom.js`는 공통 DOM 생성, URL 검사와 클립보드 기능을 제공합니다.
 
-- `index.html`: 페이지 구조 및 대화상자. 인라인 CSS·JS와 기사 데이터 없음.
-- `assets/css/style.css`: 전체 스타일. `.passage`에서 영어 본문 크기, 줄 간격 조정.
-- `assets/js/app.js`: 앱 시작, 검색/날짜 필터, 이벤트 연결, 가져오기/백업, 서버 동기화.
-- `assets/js/article.js`: 기사 카드 및 요약, 지문, 해석, 어휘, 구문, 문제, 기록, 출처 UI.
-- `assets/js/store.js`: 데이터 검증, 저장, 병합, 검색. 기존 `daily-briefing-v1` 키 유지.
-- `assets/js/archive.js`: `data/index.json`과 날짜별 JSON 로딩 및 부분 실패 처리.
-- `assets/js/dom.js`: 공통 DOM 생성, URL 검증, 클립보드.
-- `tests/store.test.js`: Node.js 기본 테스트 러너로 저장/검증/동기화 테스트.
-- `package.json`: ES modules 및 테스트 명령. 외부 패키지 없음.
+## 브리핑 자동화
 
-## 적용
+- `scripts/briefing_sources.py`에서 공식 RSS를 읽고 발행사 URL, 발행일과 이전 게시 여부를 검사합니다.
+- `scripts/briefing_prompt.md`에 기사 선정, 저작권, 요약과 문제 생성 기준을 기록합니다.
+- `scripts/publish_briefing.py`가 Codex의 JSON 응답을 검증하고, 필요한 두 데이터 파일만 격리된 임시 체크아웃에서 커밋합니다. 일반 Git 푸시를 사용하므로 동시에 다른 작업이 `main`을 갱신하면 강제 병합 없이 재시도합니다. 컨텐츠가 `main`에는 있어도 공개 사이트의 데이터 확인이 지연되면 후속 실행에서 다시 확인합니다.
+- `scripts/systemd/`는 매일 06:00 KST에 실행되는 사용자 서비스와 타이머 원본입니다. 설치와 수동 실행은 [README](README.md)를 참조하세요.
 
-기존 저장소 루트에서 ZIP을 풀고 `index.html`, `assets/`, `package.json`, `tests/`, `REFACTOR.md`를 커밋합니다. 기존 `data/`, `.nojekyll`, `README.md`는 유지하세요.
+## 로컬 미리보기와 테스트
 
 ```bash
-git pull --ff-only origin main
-unzip -o ~/Downloads/road-to-dream-refactor.zip -d .
 npm test
-git add index.html assets/ package.json tests/ REFACTOR.md
-git commit -m "Refactor briefing frontend into maintainable modules"
-git push origin main
-```
-
-Node.js 20 이상에서 `npm test`를 실행할 수 있습니다. npm install은 필요 없습니다.
-
-## 로컬 미리보기
-
-ES modules와 JSON fetch를 사용하므로 HTML을 직접 더블클릭하지 말고 저장소 루트에서 실행합니다.
-
-```bash
+python3 -m unittest discover -s tests -p 'test_*.py'
 python3 -m http.server 8000
 ```
 
-브라우저에서 `http://localhost:8000/`을 엽니다. GitHub Pages는 기존 main/(root) 설정을 그대로 사용합니다.
-
-## 데이터와 기록
-
-날짜별 데이터는 `data/YYYY-MM-DD.json`, 파일명 목록은 `data/index.json`의 문자열 배열에 있습니다. 기사 ID 및 localStorage 키를 변경하지 않았으므로 동일한 사이트 주소/브라우저에서는 기존 기록이 보존됩니다. 서버 로딩 실패 시 이전에 저장된 데이터가 있으면 계속 표시합니다. 최초 방문 때 서버 로딩에 실패하면 빈 목록을 표시합니다. 개인 기록은 GitHub에 게시되지 않습니다.
+`http://localhost:8000/`에서 사이트를 확인합니다. ES modules와 JSON의 HTTP 요청을 사용합니다. 테스트에서는 임시 로컬 Git 원격만 사용합니다. 실제 발행사와 Codex는 `--dry-run`으로 검증할 수 있습니다.

@@ -1,0 +1,13 @@
+[Unit]
+Description=Generate and publish the Road to Dream briefing
+StartLimitIntervalSec=1h
+StartLimitBurst=3
+
+[Service]
+Type=oneshot
+WorkingDirectory=%f
+ExecStart=/usr/bin/env python3 scripts/publish_briefing.py --scheduled
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+Restart=on-failure
+RestartSec=5min
+TimeoutStartSec=25min
