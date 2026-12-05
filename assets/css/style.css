@@ -1,0 +1,312 @@
+/* Site theme, layout, article components and responsive styles. */
+
+:root {
+    --bg: #f6f5f1;
+    --paper: #fff;
+    --ink: #24282b;
+    --muted: #697177;
+    --line: #deded9;
+    --accent: #98292c;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 15px/1.75 system-ui,-apple-system,sans-serif;
+}
+
+header {
+    background: #20272e;
+    color: white;
+    padding: 32px 24px 28px;
+}
+
+header .inner, main {
+    max-width: 1050px;
+    margin: auto;
+}
+
+header small {
+    letter-spacing: 2px;
+    color: #d7b6ae;
+}
+
+h1 {
+    font-family: Georgia,serif;
+    font-size: clamp(34px,6vw,55px);
+    margin: 0;
+    line-height: 1.2;
+}
+
+header p {
+    margin: 8px 0 0;
+    color: #c8cdd1;
+}
+
+main {
+    padding: 24px 18px 60px;
+}
+
+.toolbar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+button, select, input, textarea {
+    font: inherit;
+}
+
+button, select, input {
+    border: 1px solid var(--line);
+    background: white;
+    border-radius: 7px;
+    padding: 8px 12px;
+    color: var(--ink);
+}
+
+button {
+    cursor: pointer;
+}
+
+button:hover {
+    border-color: var(--accent);
+}
+
+button.primary {
+    background: var(--accent);
+    color: white;
+    border-color: var(--accent);
+}
+
+input[type=search] {
+    flex: 1;
+    min-width: 180px;
+}
+
+.meta {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.stat {
+    border-bottom: 1px solid var(--line);
+    padding: 0 0 14px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.article {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    padding: clamp(18px,4vw,36px);
+    margin-bottom: 24px;
+    box-shadow: 0 3px 14px #22222206;
+}
+
+.kicker {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: .6px;
+}
+
+.article h2 {
+    font: bold clamp(23px,4vw,34px)/1.22 Georgia,serif;
+    margin: 10px 0;
+}
+
+.article h3 {
+    margin: 25px 0 7px;
+    font-size: 17px;
+}
+
+.subtitle {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.warning {
+    color: #9a5c22;
+    font-size: 13px;
+}
+
+/* Exam-style English passage typography. */
+.passage {
+    font: clamp(14px, 1.5vw, 15px)/1.6 "Times New Roman", serif;
+    padding: 8px 0;
+}
+
+.passage p {
+    margin: 0 0 10px;
+}
+
+.translation p {
+    margin: 0 0 16px;
+}
+
+details {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    margin: 14px 0;
+    padding: 12px 16px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: 650;
+}
+
+details[open] summary {
+    margin-bottom: 12px;
+}
+
+.word {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.word:last-child {
+    border: 0;
+}
+
+.meaning {
+    color: var(--muted);
+}
+
+.opt {
+    display: block;
+    border: 1px solid var(--line);
+    padding: 12px;
+    border-radius: 7px;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+.opt input {
+    margin-right: 8px;
+}
+
+.feedback {
+    padding: 12px 0;
+    font-weight: 600;
+}
+
+.ok {
+    color: #19643d;
+}
+
+.wrong {
+    color: var(--accent);
+}
+
+.source a {
+    color: var(--accent);
+}
+
+textarea {
+    width: 100%;
+    min-height: 140px;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: white;
+    resize: vertical;
+}
+
+.note {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.complete {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.empty {
+    padding: 40px;
+    text-align: center;
+    color: var(--muted);
+}
+
+dialog {
+    max-width: 650px;
+    width: 92%;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+dialog::backdrop {
+    background: #0006;
+}
+
+.flex {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.spacer {
+    flex: 1;
+}
+
+a {
+    color: var(--accent);
+}
+
+.error {
+    color: var(--accent);
+}
+
+@media print {
+    header {
+        background: white;
+        color: black;
+    }
+
+    .toolbar, button, .complete, dialog {
+        display: none;
+    }
+
+    .article {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+}
+
+@media (max-width:540px) {
+    .word {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .word button {
+        grid-column: 2;
+        justify-self: start;
+    }
+
+    .article {
+        padding: 18px;
+    }
+
+}
+
