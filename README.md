@@ -1,1 +1,11 @@
-# pyeonip_road_to_dream
+# Daily Issue Briefing
+
+GitHub Pages 정적 웹사이트. 저장소 Settings → Pages → Deploy from a branch → main / (root) → Save. 공개 Pages 사이트에 개인정보나 저작권 기사 전문을 올리지 마세요.
+
+## 매일 갱신
+- `data/YYYY-MM-DD.json`에 기사 객체 배열을 추가합니다. 기존 파일의 스키마를 따릅니다.
+- `data/index.json` 배열에 해당 파일명을 추가합니다. 날짜별 id는 고유해야 합니다.
+- 두 변경을 함께 커밋하면 Pages 배포 후 방문 시 자동으로 불러옵니다.
+- 기존 자동 브리핑과 GitHub 커밋 연동은 별도 검증이 필요합니다. 이 패키지에는 AI API 키나 실행 스케줄러가 없습니다.
+- 학습 진도, 붙여넣은 원문, 답안은 브라우저 로컬 저장소에만 보관됩니다. 백업 내보내기로 이동할 수 있습니다.
+- 2026-12-05 자료는 이전 대화에서 만든 학습용 지문이며 출처 메타데이터는 이번에 재검증되지 않았습니다.

@@ -1,0 +1,160 @@
+[
+  {
+    "id": "2026-12-05-01",
+    "date": "2026-12-05",
+    "published": "2026-11-11",
+    "source": "The Economist",
+    "category": "미국 정치 · 국제정세",
+    "title": "Global bullies have turned uncertainty into a weapon",
+    "koTitle": "불확실성의 무기화",
+    "url": "https://www.hindustantimes.com/world-news/global-bullies-have-turned-uncertainty-into-a-weapon-101794364874099.html",
+    "access": "이전 브리핑의 학습용 지문입니다. 기사 제목·날짜·원문 접근 상태는 이번 배포 준비에서 재검증하지 않았습니다.",
+    "summary": "미국과 중국이 변동성이 높은 정책과 모호한 규제를 통해 협상력을 확보하려는 현상에 주목한다. 이러한 불확실성은 상대국의 장기적인 정책 결정을 어렵게 만든다. 다만 지나친 불확실성은 대안적인 교역 관계를 찾게 하여 기존 영향력을 약화할 수 있다. 마지막 논점은 독해 학습을 위한 확장이다.",
+    "passage": "Conventional wisdom holds that uncertainty is inimical to economic prosperity. Investors are reluctant to commit capital when future returns cannot be reasonably anticipated, while governments find it difficult to formulate coherent policies in the absence of reliable information. Yet what constitutes a liability for one actor may represent a considerable asset for another.\n\nConsider a hypothetical trading system in which a dominant economy possesses the authority to alter the conditions under which foreign goods enter its market. Were those conditions immutable, smaller economies could adjust their policies accordingly. If, however, the terms were subject to continual revision, such countries might find it more expedient to accommodate the preferences of the dominant power than to pursue their own long-term objectives.\n\nThe effectiveness of this strategy is contingent upon an asymmetrical distribution of vulnerability. A government capable of withstanding economic disruption can impose costs upon those for whom comparable disruption would be intolerable. Its influence thus derives not merely from the sanctions it actually imposes but from the possibility that such measures might be forthcoming.\n\nNevertheless, unpredictability is not an inexhaustible source of power. The more unreliable a partner becomes, the greater the incentive for others to cultivate alternative relationships. What initially appears to be an effective instrument of coercion may eventually undermine the very dependence upon which its effectiveness rests.\n\nThe fundamental question, therefore, is not whether uncertainty can be exploited for political advantage, but whether the immediate benefits of doing so outweigh the gradual erosion of the relationships that make such exploitation possible.",
+    "translation": "통념에 따르면 불확실성은 경제적 번영을 저해한다. 미래 수익을 합리적으로 예측할 수 없을 때 투자자들은 자본 투입을 꺼리며, 신뢰할 만한 정보가 없다면 정부 역시 일관된 정책을 수립하기 어렵다. 그러나 한 행위자에게 약점이 되는 것이 다른 행위자에게는 상당한 자산이 될 수 있다.\n\n지배적인 경제 강국이 외국 상품의 자국 시장 진입 조건을 변경할 권한을 가진 가상의 무역 체제를 생각해 보자. 그러한 조건이 불변이라면 규모가 작은 경제국들은 그에 맞추어 정책을 조정할 수 있을 것이다. 그러나 조건이 지속적으로 변경된다면, 이들 국가는 자신의 장기적 목표를 추구하기보다 지배적인 강대국의 요구에 순응하는 것이 더 유리하다고 판단할 수도 있다.\n\n이러한 전략의 효과는 취약성이 비대칭적으로 분포한다는 사실에 달려 있다. 경제적 혼란을 견딜 수 있는 정부는 동일한 혼란을 감당하기 어려운 상대에게 비용을 부과할 수 있다. 따라서 그 영향력은 실제로 가하는 제재뿐 아니라 그러한 조치가 취해질 가능성에서도 비롯된다.\n\n그럼에도 예측 불가능성이 무한한 권력의 원천인 것은 아니다. 교역 상대국의 신뢰성이 낮아질수록 다른 국가들이 대안적인 관계를 구축할 유인은 커진다. 처음에는 효과적인 강압 수단으로 보이는 것이 결국 그 효과의 기반인 의존성 자체를 약화할 수도 있다.\n\n따라서 근본적인 문제는 불확실성이 정치적 이익을 위해 활용될 수 있는지 여부가 아니라, 그렇게 함으로써 얻는 즉각적인 이익이 그러한 활용을 가능하게 하는 관계의 점진적 붕괴보다 더 큰지 여부이다.",
+    "vocab": [
+      [
+        "inimical to",
+        "~에 해로운"
+      ],
+      [
+        "constitute",
+        "~에 해당하다, 구성하다"
+      ],
+      [
+        "liability",
+        "약점, 부담, 부채"
+      ],
+      [
+        "immutable",
+        "불변의"
+      ],
+      [
+        "expedient",
+        "목적 달성에 유리한"
+      ],
+      [
+        "be contingent upon",
+        "~에 달려 있다"
+      ],
+      [
+        "forthcoming",
+        "곧 있을, 다가오는"
+      ],
+      [
+        "inexhaustible",
+        "고갈되지 않는"
+      ],
+      [
+        "coercion",
+        "강압"
+      ],
+      [
+        "erosion",
+        "점진적 약화, 침식"
+      ]
+    ],
+    "grammar": [
+      [
+        "Were those conditions immutable",
+        "If those conditions were immutable의 가정법 도치"
+      ],
+      [
+        "not merely A but B",
+        "A뿐만 아니라 B"
+      ]
+    ],
+    "question": "Which of the following best captures the central argument of the passage?",
+    "options": [
+      "Economic uncertainty inevitably diminishes the influence of powerful nations.",
+      "The preservation of global stability requires the elimination of economic sanctions.",
+      "Unpredictability can confer strategic advantages while potentially undermining their foundations.",
+      "Economic dependence is primarily attributable to the absence of technological innovation.",
+      "International cooperation is incompatible with the pursuit of national interests."
+    ],
+    "answer": 2,
+    "explanation": "불확실성을 활용한 단기적 권력 강화가 장기적으로 그 기반을 훼손할 수 있다는 역설이 핵심이다.",
+    "excerpt": ""
+  },
+  {
+    "id": "2026-12-05-02",
+    "date": "2026-12-05",
+    "published": "2026-12-02",
+    "source": "The Economist",
+    "category": "반도체 · 기술 패권",
+    "title": "Not all America’s new chip curbs on China are well-advised",
+    "koTitle": "미국 반도체 수출 규제의 역설",
+    "url": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-on-china-are-well-advised",
+    "access": "이전 브리핑의 학습용 지문입니다. 기사 제목·날짜·원문 접근 상태는 이번 배포 준비에서 재검증하지 않았습니다.",
+    "summary": "미국 의회에서 중국에 대한 반도체 제조 장비 수출과 서비스 제한을 담은 MATCH Act가 논의되고 있다. 기사 소개는 이 규제가 ASML 등의 기업에 피해를 주면서 효과는 제한적일 수 있다고 지적한다. 규제에 따른 중국의 자체 기술 개발 촉진과 연구개발 수익 감소는 독해 지문에서 확장한 논점이다.",
+    "passage": "Technological superiority is often regarded as an indispensable prerequisite for national security. It is hardly surprising, therefore, that governments should endeavour to prevent strategically significant technologies from falling into the hands of potential adversaries. What is considerably less obvious, however, is whether restricting access to such technologies invariably serves the interests of those imposing the restrictions.\n\nThe efficacy of technological containment depends largely on whether the targeted country possesses viable alternatives. Where substitutes are prohibitively expensive or technologically inadequate, restrictions may substantially impede industrial development. Where the requisite expertise already exists, however, external pressure may provide the impetus for accelerated domestic innovation.\n\nAn additional complication arises from the international division of labour. Unlike industries whose production processes are confined to a single country, semiconductor manufacturing relies upon an intricate network of specialised enterprises. Consequently, unilateral restrictions may impose considerable costs on firms whose commercial interests do not necessarily coincide with the geopolitical objectives of the government advocating such measures.\n\nNor should the repercussions of diminished commercial revenues be underestimated. Given that technological leadership requires sustained investment in research and development, policies that substantially curtail the revenues of incumbent firms could inadvertently compromise their capacity for innovation. The preservation of an existing technological advantage might thus come at the expense of its future sustainability.\n\nNone of this is to suggest that export controls are inherently misguided. Rather, their merits must be assessed in relation to the specific circumstances in which they are implemented. A policy ought to be judged not by the severity of the restrictions it imposes, but by the extent to which its actual consequences correspond to its purported objectives.",
+    "translation": "기술적 우위는 흔히 국가안보를 위한 필수적인 전제조건으로 여겨진다. 따라서 정부가 전략적으로 중요한 기술이 잠재적 적대국의 수중에 들어가는 것을 막으려 노력하는 것은 놀라운 일이 아니다. 그러나 그러한 기술에 대한 접근을 제한하는 것이 규제를 시행하는 국가들의 이익에 언제나 부합하는지는 훨씬 불분명하다.\n\n기술적 봉쇄의 효과는 규제 대상 국가가 실현 가능한 대안을 보유하고 있는지에 크게 좌우된다. 대체재의 가격이 감당하기 어려울 정도로 비싸거나 기술적으로 불충분한 경우, 규제는 산업 발전을 상당히 저해할 수 있다. 그러나 필요한 전문 지식이 이미 존재하는 경우, 외부의 압력은 국내 기술 혁신을 가속하는 원동력이 될 수 있다.\n\n국제적 분업으로부터 또 다른 복잡한 문제가 발생한다. 생산 과정이 단일 국가에 국한된 산업들과 달리 반도체 제조는 전문화된 기업들의 복잡한 연결망에 의존한다. 따라서 일방적인 규제는 상업적 이해관계가 그러한 조치를 옹호하는 정부의 지정학적 목표와 반드시 일치하지는 않는 기업들에 상당한 비용을 부과할 수 있다.\n\n상업적 수익 감소의 파급 효과 역시 과소평가되어서는 안 된다. 기술적 우위를 유지하려면 연구개발에 지속적으로 투자해야 한다는 점을 고려할 때 기존 선도 기업들의 수익을 크게 감소시키는 정책은 의도치 않게 혁신 역량을 저해할 수 있다. 현재의 기술적 우위를 보존하는 것이 미래의 지속 가능성을 희생시키는 결과를 낳을 수도 있다.\n\n이상의 내용이 수출 규제 자체가 본질적으로 잘못되었다는 것을 의미하는 것은 아니다. 오히려 수출 규제의 타당성은 그것이 시행되는 구체적인 상황과 관련하여 평가되어야 한다. 정책은 그것이 부과하는 규제의 강도가 아니라 실제 결과가 표방하는 목표에 어느 정도 부합하는지를 기준으로 평가되어야 한다.",
+    "vocab": [
+      [
+        "prerequisite",
+        "전제조건, 필수조건"
+      ],
+      [
+        "invariably",
+        "예외 없이, 언제나"
+      ],
+      [
+        "efficacy",
+        "효능, 효과성"
+      ],
+      [
+        "prohibitively",
+        "감당하기 어려울 정도로"
+      ],
+      [
+        "requisite",
+        "필요한, 필수적인"
+      ],
+      [
+        "impetus",
+        "추진력, 원동력"
+      ],
+      [
+        "repercussion",
+        "파급 효과"
+      ],
+      [
+        "curtail",
+        "축소하다, 삭감하다"
+      ],
+      [
+        "incumbent",
+        "기존의, 현직의"
+      ],
+      [
+        "purported",
+        "~라고 주장되는, 표방하는"
+      ]
+    ],
+    "grammar": [
+      [
+        "Nor should S + V",
+        "S 역시 V해서는 안 된다 (부정어 도치)"
+      ],
+      [
+        "None of this is to suggest that",
+        "이상의 내용이 ~을 의미하는 것은 아니다"
+      ],
+      [
+        "at the expense of",
+        "~을 희생시키면서"
+      ]
+    ],
+    "question": "Which of the following would the author most likely agree with?",
+    "options": [
+      "The more stringent export restrictions become, the more effectively they preserve technological supremacy.",
+      "National security considerations should invariably take precedence over commercial interests.",
+      "Technological interdependence renders all forms of export control futile.",
+      "The desirability of export controls depends on their practical consequences rather than their restrictiveness.",
+      "Domestic innovation in developing countries is independent of external economic pressure."
+    ],
+    "answer": 3,
+    "explanation": "규제의 강도가 아니라 실제 효과를 기준으로 정책을 평가해야 한다는 주장이다.",
+    "excerpt": ""
+  }
+]
