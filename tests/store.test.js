@@ -14,7 +14,10 @@ test('retains existing v1 study data and replaces articles by ID', () => {
     const saved = { articles: [article], notes: { [article.id]: 'note' }, answers: { [article.id]: 1 }, done: { [article.id]: true } };
     let data = JSON.stringify(saved);
     const store = createStore({ getItem: () => data, setItem: (key, value) => { assert.equal(key, 'daily-briefing-v1'); data = value; } });
-    store.mergeArticles([{ ...article, title: 'Updated' }]);
+    const cached = store.state.articles;
+    assert.equal(store.mergeArticles([{ ...article }]), false);
+    assert.equal(store.state.articles, cached);
+    assert.equal(store.mergeArticles([{ ...article, title: 'Updated' }]), true);
     store.save();
     assert.equal(store.state.articles.length, 1);
     assert.equal(JSON.parse(data).articles[0].title, 'Updated');

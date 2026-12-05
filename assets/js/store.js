@@ -60,8 +60,15 @@ export function createStore(storage, onStorageError = () => {}) {
 
     function mergeArticles(articles) {
         const byId = new Map(state.articles.map((article) => [article.id, article]));
-        for (const article of articles) byId.set(article.id, article);
-        state.articles = [...byId.values()];
+        let changed = false;
+        for (const article of articles) {
+            const previous = byId.get(article.id);
+            if (previous && JSON.stringify(previous) === JSON.stringify(article)) continue;
+            byId.set(article.id, article);
+            changed = true;
+        }
+        if (changed) state.articles = [...byId.values()];
+        return changed;
     }
 
     function importBackup(raw) {

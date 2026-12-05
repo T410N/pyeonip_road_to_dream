@@ -87,9 +87,10 @@ async function syncArchive() {
     const status = $('syncStatus');
     try {
         const { articles, failed } = await fetchArchive();
-        store.mergeArticles(articles);
-        store.save();
-        refreshDates();
+        if (store.mergeArticles(articles)) {
+            store.save();
+            refreshDates();
+        }
         status.textContent = failed
             ? '일부 날짜를 불러오지 못했습니다. 저장된 자료를 표시합니다.'
             : '서버 브리핑 동기화 완료 · 학습 기록은 이 브라우저에 저장됩니다.';
