@@ -310,3 +310,35 @@ a {
 
 }
 
+
+.vocab-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 8px;
+}
+
+.vocab-controls label {
+    display: grid;
+    flex: 1 1 160px;
+    gap: 4px;
+}
+
+.vocab-controls input {
+    min-width: 0;
+}
+
+.vocab-controls button:disabled {
+    cursor: default;
+    color: var(--muted);
+    border-color: var(--line);
+}
+
+.vocab-question {
+    border-top: 1px solid var(--line);
+    padding: 12px 0;
+}
+
+.vocab-feedback {
+    margin: 6px 0 0;
+}

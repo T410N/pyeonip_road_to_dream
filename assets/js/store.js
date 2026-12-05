@@ -23,6 +23,13 @@ function record(value) {
     return value && typeof value === 'object' && !Array.isArray(value) ? value : {};
 }
 
+function vocabularyProgress(value) {
+    const entries = Object.entries(record(value)).filter(([, attempt]) =>
+        attempt && typeof attempt.answer === 'string' && typeof attempt.correct === 'boolean'
+        && Array.isArray(attempt.accepted) && attempt.accepted.every((answer) => typeof answer === 'string'));
+    return Object.fromEntries(entries);
+}
+
 export function createStore(storage, onStorageError = () => {}) {
     let initial = {};
     try {
@@ -36,6 +43,7 @@ export function createStore(storage, onStorageError = () => {}) {
         notes: record(initial.notes),
         answers: record(initial.answers),
         done: record(initial.done),
+        vocabProgress: vocabularyProgress(initial.vocabProgress),
     };
     let warned = false;
 
@@ -67,6 +75,7 @@ export function createStore(storage, onStorageError = () => {}) {
             for (const key of ['notes', 'answers', 'done']) {
                 state[key] = { ...state[key], ...record(data[key]) };
             }
+            state.vocabProgress = { ...state.vocabProgress, ...vocabularyProgress(data.vocabProgress) };
         }
         save();
         return articles.map((article) => article.date).sort().at(-1);

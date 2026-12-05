@@ -41,3 +41,23 @@ test('archive deduplicates dates and tolerates partial failure', async () => {
     const result = await fetchArchive(get);
     assert.deepEqual(result, { articles: [article], failed: 1 });
 });
+
+test('stores vocabulary results and restores them from a backup without dropping other study data', () => {
+    const key = '["2026-12-05-01","word","뜻"]';
+    const attempt = { answer: '의미', correct: true, accepted: ['의미'] };
+    let raw = JSON.stringify({ articles: [article], done: { [article.id]: true } });
+    const storage = { getItem: () => raw, setItem: (_, value) => { raw = value; } };
+    const store = createStore(storage);
+    assert.deepEqual(store.state.vocabProgress, {});
+    store.state.vocabProgress[key] = attempt;
+    store.save();
+    assert.deepEqual(createStore(storage).state.vocabProgress[key], attempt);
+
+    const restored = createStore({ getItem: () => null, setItem: () => {} });
+    restored.importBackup(raw);
+    assert.deepEqual(restored.state.vocabProgress[key], attempt);
+    assert.equal(restored.state.done[article.id], true);
+
+    restored.importBackup(JSON.stringify([article]));
+    assert.deepEqual(restored.state.vocabProgress[key], attempt);
+});

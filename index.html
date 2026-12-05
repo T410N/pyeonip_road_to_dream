@@ -50,7 +50,7 @@
 
     <dialog id="helpDialog">
         <h2>사용법</h2>
-        <p>날짜를 선택하고 기사별 요약과 영어 지문을 읽으세요. 번역을 펼치고 단어 뜻을 가린 채 복습한 뒤 객관식 문제를 풀면 바로 채점됩니다.</p>
+        <p>날짜를 선택하고 기사별 요약과 영어 지문을 읽으세요. 번역을 펼쳐 읽고 어휘 시험에서 뜻을 입력하세요. 오답 노트에서 틀린 단어만 다시 풀 수 있습니다. 객관식 문제는 선택 즉시 채점됩니다.</p>
         <p>브리핑은 서버에서 불러오며, 필요하면 JSON으로 직접 추가할 수 있습니다. 백업으로 다른 브라우저에 학습 기록을 옮길 수 있습니다.</p>
         <textarea readonly id="prompt" aria-label="브리핑 생성 요청">오늘의 편입 영어 시사 브리핑을 The Economist 최소 2개, 기타 매체 최대 1개로 작성하고 JSON 배열로 제공해. 기사 검증 필수. passage는 250~350단어 창작 영어 지문, translation은 해당 지문의 한국어 해석, excerpt는 최대 25단어의 확인된 짧은 원문 인용(없으면 빈 문자열). 저작권 기사 전문은 복제하지 마. 각 객체는 id, date(브리핑 날짜 YYYY-MM-DD), published(기사 발행일), source, category, title, koTitle, url, access(전문 접근 여부), summary, passage, translation, vocab([[영어,뜻]]), grammar([[구문,설명]]), question, options(문자열 5개), answer(0부터 시작하는 정답 번호), explanation, excerpt 필드를 포함해.</textarea>
         <div class="flex">

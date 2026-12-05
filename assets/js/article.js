@@ -1,4 +1,5 @@
 import { element, paragraphs, disclosure, button, safeUrl, copyText } from './dom.js';
+import { renderVocabulary } from './vocabulary.js';
 
 function renderHeader(card, article, index) {
     const source = article.source === 'The Economist' ? 'THE ECONOMIST' : `타 매체 · ${article.source}`;
@@ -28,43 +29,6 @@ function renderReading(card, article) {
     paragraphs(content, article.translation);
     translation.append(content);
     card.append(translation);
-}
-
-function renderVocabulary(card, article) {
-    card.append(element('h3', '주요 어휘'));
-    const rows = element('div');
-    const controls = [];
-    const all = button('뜻 모두 보기', () => {
-        const show = !controls.every((control) => control.visible());
-        controls.forEach((control) => control.set(show));
-        updateAllLabel();
-    });
-    function updateAllLabel() {
-        all.textContent = controls.length && controls.every((control) => control.visible())
-            ? '뜻 모두 숨기기' : '뜻 모두 보기';
-    }
-    card.append(all);
-
-    for (const [word, definition] of article.vocab) {
-        const row = element('div', undefined, 'word');
-        const meaning = element('span', '········', 'meaning');
-        let visible = false;
-        const toggle = button('보기', () => {
-            set(!visible);
-            updateAllLabel();
-        });
-        function set(value) {
-            visible = value;
-            meaning.textContent = visible ? definition : '········';
-            toggle.textContent = visible ? '숨기기' : '보기';
-            toggle.setAttribute('aria-pressed', String(visible));
-        }
-        set(false);
-        controls.push({ set, visible: () => visible });
-        row.append(element('strong', word), meaning, toggle);
-        rows.append(row);
-    }
-    card.append(rows);
 }
 
 function renderGrammar(card, article) {
@@ -153,7 +117,7 @@ export function renderArticle(article, index, store, updateProgress) {
     const card = element('article', undefined, 'article');
     renderHeader(card, article, index);
     renderReading(card, article);
-    renderVocabulary(card, article);
+    renderVocabulary(card, article, store);
     renderGrammar(card, article);
     renderQuiz(card, article, index, store);
     renderCompletion(card, article, store, updateProgress);
