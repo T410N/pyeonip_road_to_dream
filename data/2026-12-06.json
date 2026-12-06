@@ -1,0 +1,140 @@
+[
+    {
+        "id": "2026-12-06-f43ca79cdbc52925",
+        "date": "2026-12-06",
+        "published": "2026-12-03",
+        "source": "The Economist",
+        "category": "유럽 경제·스타트업 정책",
+        "title": "If Europe does not treat startups better, it will lose more to America",
+        "koTitle": "유럽이 스타트업에 더 나은 환경을 마련하지 않으면 미국에 더 많이 빼앗길 것이다",
+        "url": "https://www.economist.com/leaders/2026/12/03/if-europe-does-not-treat-startups-better-it-will-lose-more-to-america",
+        "access": "공식 RSS의 제목과 소개문으로 확인 · 기사 전문 미확인",
+        "summary": "이 사설은 유럽이 스타트업의 여건을 개선하지 않으면 미국에 더 많은 것을 빼앗길 것이라고 경고한다. 공개 소개문은 타당한 개혁을 약화하는 일이 유럽 스스로에 손해를 끼치는 선택이라고 평가한다.",
+        "passage": "A startup can survive a demanding rule if it knows what compliance entails and can spread the cost over enough customers. A succession of individually modest requirements may prove more forbidding. Each time the firm enters another jurisdiction, it may have to decipher a new set of instructions, pay for fresh advice, and postpone the point at which it can start earning revenue. Much of that expenditure must be incurred before the firm knows whether local demand will justify it.\n\nImagine a young company that sells scheduling software to small businesses. It could adapt its product to suit customers in several neighboring markets, but it must also establish whether each market treats its standard contract differently. An established competitor can assign that work to staff already on the payroll. The startup must either divert its founders from developing the product or pay advisers out of a finite budget. Even where the eventual fees are manageable, the uncertainty surrounding them makes it harder to decide which expansion plans are worth funding.\n\nThere are legitimate reasons to retain local discretion. A uniform rule can overlook differences in how customers seek redress, and the apparent simplicity of a single standard may conceal substantial transition costs. Yet a compromise that leaves each jurisdiction free to demand its own evidence of compliance may preserve much of the burden that prompted reform. A common rule is valuable to a growing firm only insofar as it can rely on decisions made under that rule when it enters another market.\n\nThe effect of fragmentation may therefore become visible well before a company relocates. Investors can steer it toward a market in which testing demand requires fewer preliminary commitments. Once the company has hired staff and built relationships there, expanding elsewhere becomes a separate decision, even if the barriers that shaped its initial choice are eventually lowered.",
+        "translation": "스타트업은 규정을 준수하려면 무엇을 해야 하는지 알고 그 비용을 충분히 많은 고객에게 분산할 수 있다면 까다로운 규정도 감당할 수 있다. 하나하나는 그다지 부담스럽지 않은 요건이라도 잇따라 적용되면 훨씬 넘기 어려운 장벽이 될 수 있다. 기업은 새로운 관할 지역에 진출할 때마다 새로운 지침을 해석하고, 별도로 자문 비용을 지불하며, 매출을 내기 시작하는 시점을 늦춰야 할 수도 있다. 그 지출의 상당 부분은 현지 수요가 비용을 정당화할 만큼 충분할지 알기 전에 발생한다.\n\n소기업에 일정 관리 소프트웨어를 판매하는 신생 기업을 가정해 보자. 이 기업은 인접한 여러 시장의 고객에 맞게 제품을 조정할 수 있지만, 각 시장에서 자사의 표준 계약을 다르게 취급하는지도 확인해야 한다. 기존 경쟁사는 이미 고용하고 있는 직원에게 이 일을 맡길 수 있다. 스타트업은 창업자들이 제품 개발에 쓸 시간을 이 일에 돌리거나 한정된 예산에서 자문료를 내야 한다. 최종 비용이 감당할 만한 경우에도 비용이 얼마나 들지 확실하지 않으면 어느 진출 계획에 자금을 투입할지 결정하기가 더 어려워진다.\n\n지역별 재량을 유지할 타당한 이유도 있다. 획일적인 규정은 고객이 피해 구제를 요청하는 방식의 차이를 간과할 수 있고, 단일 기준이 겉보기에는 단순해도 그 이면에는 상당한 전환 비용이 숨어 있을 수 있다. 그러나 각 관할 지역이 여전히 자체적인 규정 준수 증빙을 요구할 수 있게 하는 절충안은 애초에 개혁을 촉발한 부담을 상당 부분 남겨 둘 수 있다. 공통 규정은 성장하는 기업이 다른 시장에 진출할 때 그 규정에 따라 내려진 결정을 근거로 삼을 수 있는 범위에서만 가치가 있다.\n\n따라서 규제 분절의 영향은 기업이 이전하기 훨씬 전부터 드러날 수 있다. 투자자들은 수요를 확인하기 전에 미리 감수해야 하는 부담이 더 적은 시장으로 기업을 이끌 수 있다. 일단 그곳에서 직원을 채용하고 관계를 구축하면, 처음의 선택에 영향을 준 장벽이 나중에 낮아지더라도 다른 곳으로 진출할지는 별개의 결정이 된다.",
+        "vocab": [
+            [
+                "entails",
+                "수반하다, 필요로 하다"
+            ],
+            [
+                "forbidding",
+                "접근하거나 감당하기 어려운"
+            ],
+            [
+                "jurisdiction",
+                "관할 지역 또는 관할권"
+            ],
+            [
+                "decipher",
+                "복잡하거나 불명확한 내용을 해석하다"
+            ],
+            [
+                "incurred",
+                "비용이나 부담이 발생한"
+            ],
+            [
+                "redress",
+                "피해 구제"
+            ],
+            [
+                "fragmentation",
+                "분절, 여러 부분으로 나뉜 상태"
+            ]
+        ],
+        "grammar": [
+            [
+                "Even where the eventual fees are manageable",
+                "even where는 장소뿐 아니라 특정 상황도 나타낸다. 여기서는 ‘최종 비용을 감당할 수 있는 경우에도’라는 양보의 뜻이다."
+            ],
+            [
+                "only insofar as it can rely on decisions made under that rule",
+                "only insofar as는 ‘~하는 범위에서만’이라는 뜻으로 앞서 제시한 가치의 범위를 제한한다. made under that rule은 decisions를 뒤에서 수식하는 과거분사구다."
+            ],
+            [
+                "a market in which testing demand requires fewer preliminary commitments",
+                "전치사와 관계대명사가 결합한 in which가 a market을 수식한다. 관계절 안에서는 동명사구 testing demand가 requires의 주어다."
+            ]
+        ],
+        "question": "Which inference about regulatory reform is best supported by the passage?",
+        "options": [
+            "Adopting a uniform standard is sufficient to remove most expansion costs even when each jurisdiction demands separate proof of compliance.",
+            "The main advantage of regulatory reform is that it makes startups more willing to relocate after establishing themselves abroad.",
+            "Startups are generally deterred more by the final amount of compliance fees than by uncertainty about what they will have to pay.",
+            "The benefits of a common rule depend partly on whether compliance decisions can be relied on across jurisdictions.",
+            "Allowing local discretion is defensible only when a uniform rule would impose higher costs on established competitors."
+        ],
+        "answer": 3,
+        "explanation": "정답은 D다. 셋째 문단은 공통 규정이 있어도 각 관할 지역이 별도의 증빙을 요구하면 기존 부담이 상당 부분 남을 수 있다고 설명한다. 다른 시장에서도 앞서 내려진 준수 결정을 근거로 삼을 수 있어야 반복 비용을 줄일 수 있다는 뜻이다. A는 단일 기준의 단순함에 주목해 그럴듯하지만, 본문은 단일 기준 아래에서도 지역별 증빙 요구가 유지될 수 있다는 점을 지적한다.",
+        "excerpt": ""
+    },
+    {
+        "id": "2026-12-06-b25614f0242c279d",
+        "date": "2026-12-06",
+        "published": "2026-12-03",
+        "source": "The Economist",
+        "category": "노동경제·AI와 신입 채용",
+        "title": "Is AI to blame for the graduate recession?",
+        "koTitle": "대졸 신입 채용 한파, AI 탓일까?",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+        "access": "공식 RSS의 제목과 소개문으로 확인 · 기사 전문 미확인",
+        "summary": "이 기사는 대졸자의 취업난을 AI 탓으로 볼 수 있는지 묻는다. 공개 소개문은 그 어려움이 챗GPT보다 화상회의 도구인 줌과 관련된 업무 방식의 변화에서 시작됐을 가능성을 제기한다.",
+        "passage": "When employers hire fewer recent graduates, automation offers an intuitively appealing explanation. If software can perform the routine assignments once entrusted to beginners, firms may have fewer reasons to recruit them. But a position can become less attractive to an employer even if all its constituent tasks still require human labor. What matters is whether a firm can turn an inexperienced recruit into someone capable of working independently at a cost it is willing to bear.\n\nSuppose a firm moves to remote work while leaving its technology and workload otherwise unchanged. In a shared office, a junior employee who hesitates over an ambiguous instruction might ask a passing colleague for clarification. At a distance, the same employee may wait until a scheduled meeting or proceed on a mistaken assumption. The accumulated cost of those delays can make hiring someone who already knows the work more attractive, even at a higher salary. On this account, the scarcity of junior jobs reflects a change in the cost of developing judgment within the firm.\n\nRemote work can also broaden the pool of applicants, and written feedback can be consulted long after a conversation would have been forgotten. A firm that reserves time for supervision may preserve many of the benefits of informal instruction. Much depends on how easily the judgment a novice needs can be articulated and how soon an error must be caught for feedback to be useful.\n\nA decline in graduate hiring alone cannot distinguish between these explanations. One would want to know whether the employer ceased to assign certain tasks altogether or continued to need them done but shifted them to experienced staff. Even that distinction leaves room for both forces to operate in a single firm. The fate of a job title is an imperfect guide to what happened to the work it once encompassed.",
+        "translation": "기업이 최근 졸업한 사람을 덜 채용할 때 자동화는 직관적으로 설득력 있는 설명이다. 소프트웨어가 한때 신입에게 맡기던 일상적인 업무를 수행할 수 있다면 기업이 신입을 뽑을 이유가 줄어들 수 있다. 그러나 어떤 직무를 구성하는 모든 과업에 여전히 사람의 노동이 필요하더라도 기업 입장에서 그 자리를 채용으로 충원할 유인은 줄어들 수 있다. 중요한 것은 기업이 감수할 만한 비용으로 경험이 없는 신입을 독립적으로 일할 수 있는 사람으로 키울 수 있느냐다.\n\n한 기업이 다른 기술이나 업무량에는 변화가 없는 상태에서 원격근무로 전환한다고 가정해 보자. 같은 사무실이라면 모호한 지시를 받고 망설이는 신입 직원이 지나가는 동료에게 설명을 부탁할 수 있다. 떨어져 근무할 때는 같은 직원이 예정된 회의까지 기다리거나 잘못된 가정을 바탕으로 일을 진행할 수 있다. 이런 지연에 따른 비용이 쌓이면 더 높은 급여를 주더라도 이미 업무를 아는 사람을 채용하는 편이 더 매력적일 수 있다. 이 설명에 따르면 신입 일자리의 부족은 기업 내부에서 업무 판단력을 기르는 데 드는 비용이 달라진 결과다.\n\n원격근무는 지원자 범위를 넓힐 수도 있으며, 서면 피드백은 말로 나눈 내용이라면 이미 잊혔을 시점보다 훨씬 나중에도 다시 확인할 수 있다. 지도에 시간을 따로 배정하는 기업은 일상적인 업무 중에 이루어지는 비공식 지도의 장점을 상당 부분 유지할 수 있다. 이는 초보자에게 필요한 판단 기준을 말로 얼마나 쉽게 설명할 수 있는지, 그리고 피드백이 효과를 내려면 오류를 얼마나 빨리 발견해야 하는지에 크게 좌우된다.\n\n대졸자 채용이 줄었다는 사실만으로는 이러한 설명들을 구별할 수 없다. 기업이 일부 업무 자체를 더 이상 배정하지 않는지, 아니면 여전히 그 업무를 수행할 필요가 있어 경력 직원에게 넘겼는지 살펴봐야 한다. 그렇게 구별하더라도 한 기업에서 두 요인이 함께 작용할 가능성은 남는다. 직책이 어떻게 바뀌었는지만으로는 한때 그 직책에 속했던 업무가 어떻게 되었는지 정확히 알기 어렵다.",
+        "vocab": [
+            [
+                "entrusted",
+                "일이나 책임을 맡긴"
+            ],
+            [
+                "constituent",
+                "전체를 구성하는"
+            ],
+            [
+                "ambiguous",
+                "여러 해석이 가능해 모호한"
+            ],
+            [
+                "on this account",
+                "이 설명에 따르면"
+            ],
+            [
+                "reserves",
+                "특정 목적을 위해 따로 확보하다"
+            ],
+            [
+                "articulated",
+                "말이나 글로 명확히 표현된"
+            ],
+            [
+                "encompassed",
+                "아울렀다, 포함했다"
+            ]
+        ],
+        "grammar": [
+            [
+                "the routine assignments once entrusted to beginners",
+                "과거분사구 once entrusted to beginners가 앞의 assignments를 수식한다. once는 여기서 ‘한때’라는 뜻이다."
+            ],
+            [
+                "long after a conversation would have been forgotten",
+                "would have been forgotten은 가정적 결과를 나타내는 완료 수동형이다. 피드백이 서면이 아니라 대화로 주어졌다면 이미 잊혔을 상황을 나타낸다."
+            ],
+            [
+                "whether the employer ceased to assign certain tasks altogether or continued to need them done but shifted them to experienced staff",
+                "whether A or B가 know의 목적어인 간접의문절을 이끈다. B 내부의 need them done에서는 them이 과업을 가리키며, 과거분사 done은 그 과업이 수행되어야 함을 나타낸다."
+            ]
+        ],
+        "question": "Which observation would most directly support the passage's explanation based on the cost of training novices?",
+        "options": [
+            "Firms buy software that handles routine assignments previously performed by graduates, and the volume of those assignments given to staff falls.",
+            "After moving to remote work, firms find it harder to supervise beginners and assign the same routine work to experienced employees.",
+            "Remote vacancies attract more applicants, while firms continue to hire and supervise graduates at the same rate.",
+            "Firms reduce recruitment at every level after customer demand falls and the total workload declines.",
+            "Firms retain their junior employees but give them new job titles while preserving their duties and supervision."
+        ],
+        "answer": 1,
+        "explanation": "정답은 B다. 둘째 문단의 가상 사례에서는 원격근무로 전환한 뒤 신입이 제때 도움을 받기가 어려워지고, 기업은 더 높은 급여를 주더라도 이미 업무를 아는 사람을 선호할 수 있다. 따라서 같은 업무가 경력자에게 넘어가고 신입 지도가 어려워졌다는 관찰은 이 설명을 뒷받침한다. A 역시 신입 채용 감소와 양립하지만, 과업이 소프트웨어로 넘어갔다는 점에서 본문의 자동화 설명을 뒷받침한다.",
+        "excerpt": ""
+    }
+]
