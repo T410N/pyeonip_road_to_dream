@@ -1,0 +1,140 @@
+[
+    {
+        "id": "2026-12-09-05940669a495b95e",
+        "date": "2026-12-09",
+        "published": "2026-12-08",
+        "source": "The Economist",
+        "category": "국제정치·미국의 동맹 정책",
+        "title": "Gulf allies are angry with Donald Trump and Democrats alike",
+        "koTitle": "걸프 동맹국들은 도널드 트럼프와 민주당 모두에게 화가 나 있다",
+        "url": "https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike",
+        "access": "공식 RSS의 제목과 소개문으로 확인 · 기사 전문 미확인",
+        "summary": "이코노미스트는 걸프 동맹국들이 도널드 트럼프와 미국 민주당 양쪽에 분노하면서도, 미국이 자신들을 버릴 가능성을 두려워한다고 소개한다.",
+        "passage": "A government can resent the conduct of a powerful ally while regarding the prospect of its departure with alarm. The two judgments concern different things. Resentment reflects dissatisfaction with how the stronger partner exercises its discretion, whereas fear of abandonment reflects the costs of losing access to capabilities that the weaker partner would struggle to replace. Indeed, the more indispensable the relationship appears, the more galling it may be to discover how little influence one has over its terms.\n\nSuppose a small coastal state relies on an outside partner to monitor nearby shipping lanes during a crisis. Its ministers might object when that partner changes the conditions under which it will share information. Yet even a more congenial government elsewhere might lack the equipment or trained personnel to provide comparable coverage. The ministers could therefore have good reason to deepen cooperation with a partner whose conduct they have publicly criticized. Continued cooperation would reveal the scarcity of substitutes, even if the public criticism revealed genuine anger.\n\nA plausible objection is that open criticism can itself make abandonment more likely. A powerful partner whose leaders perceive criticism as an affront may become less willing to defend the arrangement before a skeptical domestic audience. But silence carries costs as well. If ministers acquiesce whenever the terms change, their own constituents may conclude that the relationship leaves them too little room for independent judgment. Criticism can thus be an attempt to preserve domestic support for cooperation, even as it complicates relations abroad.\n\nThe durability of such an arrangement depends partly on whether both governments can distinguish demands for revised terms from preparations to leave. Where alternatives are scarce, the smaller state has an especially strong incentive to renegotiate the relationship it already has.",
+        "translation": "한 정부는 강대국 동맹의 행태에 분개하면서도 그 동맹국이 떠날 가능성에는 불안을 느낄 수 있다. 두 판단은 서로 다른 대상을 향한다. 분노는 강한 쪽이 재량권을 행사하는 방식에 대한 불만을 반영하는 반면, 버림받을지 모른다는 두려움은 약한 쪽이 대체하기 어려운 역량을 더 이상 이용할 수 없게 될 때 치러야 하는 비용을 반영한다. 실제로 그 관계가 필수불가결해 보일수록, 관계의 조건을 정하는 데 자국이 발휘할 수 있는 영향력이 얼마나 작은지 깨닫는 일이 더 분통 터질 수 있다.\n\n한 작은 연안국이 위기 때 인근 항로를 감시하기 위해 외부 동맹국에 의존한다고 가정해 보자. 그 동맹국이 정보를 공유하는 조건을 바꾸면 연안국 장관들은 이의를 제기할 수 있다. 하지만 다른 곳에 관계를 맺기 더 수월한 정부가 있더라도, 그 정부에는 비슷한 범위를 감시할 장비나 훈련된 인력이 부족할 수 있다. 따라서 장관들이 공개적으로 행태를 비판한 동맹국과 협력을 강화하는 데에는 충분한 이유가 있을 수 있다. 공개 비판이 진정한 분노를 드러내더라도, 협력을 이어 가는 것은 대안이 부족하다는 점을 보여 줄 것이다.\n\n공개 비판 자체가 동맹국이 등을 돌릴 가능성을 키울 수 있다는 반론에는 일리가 있다. 강대국 동맹의 지도자들이 비판을 모욕으로 받아들이면, 이 협력 관계에 회의적인 자국 여론을 상대로 그 필요성을 옹호하려는 의지가 약해질 수 있다. 그러나 침묵에도 비용이 따른다. 조건이 바뀔 때마다 장관들이 마지못해 받아들인다면, 자국 유권자들은 이 관계가 독자적으로 판단할 여지를 너무 적게 남긴다고 결론 내릴 수 있다. 따라서 비판은 대외 관계를 복잡하게 만드는 동시에 협력에 대한 국내 지지를 유지하려는 시도일 수 있다.\n\n이런 협력 관계가 얼마나 오래 지속될지는 두 정부가 조건을 바꾸자는 요구와 관계에서 이탈하기 위한 준비를 구분할 수 있는지에 어느 정도 달려 있다. 대안이 부족할 때 약소국에는 기존 관계의 조건을 재협상할 유인이 특히 크다.",
+        "vocab": [
+            [
+                "discretion",
+                "재량권"
+            ],
+            [
+                "abandonment",
+                "방기, 동맹국을 저버림"
+            ],
+            [
+                "galling",
+                "분통 터지게 하는"
+            ],
+            [
+                "congenial",
+                "성향이 잘 맞는, 상대하기 편한"
+            ],
+            [
+                "affront",
+                "모욕"
+            ],
+            [
+                "acquiesce",
+                "마지못해 받아들이다"
+            ],
+            [
+                "constituents",
+                "유권자들"
+            ]
+        ],
+        "grammar": [
+            [
+                "the more indispensable the relationship appears, the more galling it may be to discover how little influence one has over its terms",
+                "‘the + 비교급’ 두 절이 비례 관계를 나타낸다. 뒤 절의 it은 가주어이고 to discover 이하가 진주어다. how little influence로 시작하는 간접의문문이 discover의 목적어다."
+            ],
+            [
+                "A powerful partner whose leaders perceive criticism as an affront",
+                "소유격 관계대명사 whose가 선행사 A powerful partner와 leaders를 연결한다. perceive A as B는 ‘A를 B로 받아들이다’라는 뜻이다."
+            ],
+            [
+                "even as it complicates relations abroad",
+                "even as는 두 상황의 동시성을 나타내면서 양보의 뉘앙스를 더한다. it은 문장의 주어인 Criticism을 가리킨다."
+            ]
+        ],
+        "question": "What does the passage imply about a smaller state's public criticism of a powerful ally?",
+        "options": [
+            "Public criticism generally indicates that the smaller state has secured a viable replacement for its ally.",
+            "A smaller state may criticize an ally to defend its interests while still wanting the relationship to continue.",
+            "A smaller state can reliably reduce the risk of abandonment by keeping its objections private.",
+            "Public criticism can benefit a smaller state only when the stronger ally faces no domestic opposition.",
+            "A decision to deepen cooperation suggests that the smaller state's original objections were insincere."
+        ],
+        "answer": 1,
+        "explanation": "정답은 B다. 둘째 문단의 연안국은 비슷한 감시 역량을 제공할 대안이 부족해 기존 동맹과의 협력을 강화할 이유가 있다. 셋째 문단에서는 공개 비판이 자국 내 협력 지지를 유지하는 데 도움이 될 수 있다고 설명하고, 마지막 문단에서는 조건 변경 요구와 이탈 준비를 구분한다. A는 공개 비판 자체를 대체 동맹을 확보했다는 증거로 해석하지만, 가상 사례의 전제는 대체 수단이 부족하다는 것이다. [동맹 의존과 방기 우려에 관한 배경 자료](https://academic.oup.com/isq/article/70/2/sqag029/8667715)",
+        "excerpt": ""
+    },
+    {
+        "id": "2026-12-09-183cfc113a476499",
+        "date": "2026-12-09",
+        "published": "2026-12-03",
+        "source": "The Economist",
+        "category": "산업정책·글로벌 공급망",
+        "title": "Why the world’s democracies must out-manufacture China",
+        "koTitle": "세계의 민주주의 국가들은 왜 중국보다 더 많이 제조해야 하는가",
+        "url": "https://www.economist.com/leaders/2026/12/03/why-the-worlds-democracies-must-out-manufacture-china",
+        "access": "공식 RSS의 제목과 소개문으로 확인 · 기사 전문 미확인",
+        "summary": "이코노미스트 사설은 세계의 민주주의 국가들이 중국을 능가하는 제조 역량을 갖춰야 한다고 주장하며, 다른 나라들이 제조업에서의 취약성을 줄일 수 있다고 본다.",
+        "passage": "A country can produce more goods while leaving its most consequential industrial dependencies intact. Imagine a government that subsidizes factories assembling electrical equipment. The subsidy raises domestic output, and the new factories employ workers who might otherwise have sought jobs elsewhere. Yet if every factory depends on a specialized component available from a single overseas supplier, the additional capacity may be useless during the very disruption that prompted the subsidy. A policy designed to secure production would then have expanded the number of plants exposed to the same interruption.\n\nManufacturing resilience depends partly on substitutability. Suppose a second producer can make the missing component, but its version requires expensive changes to the equipment in which it is installed. That producer offers some protection against a prolonged shortage, since manufacturers would eventually have time to adapt. Its existence does little for a factory facing an immediate shutdown. Conversely, if buyers qualify a second component in advance, a supplier with modest capacity may keep essential production running while other buyers wait for deliveries.\n\nThere is a defensible case for placing some capacity at home. A domestic facility can be easier for a government to coordinate with in an emergency, and a minimum level of demand can justify investments that private firms would otherwise defer. The benefit diminishes, however, if the facility relies on the same specialized inputs as the foreign plants it is intended to supplement. An overseas producer with an independent supply network might then offer better insurance against a disruption at that particular point in the chain.\n\nThe practical question is how much production can continue when a critical link fails. The answer depends on where spare capacity exists, how quickly it can be used, and whether it is exposed to the same risks as the capacity it would replace.",
+        "translation": "한 나라는 생산량을 늘리면서도 산업에서 가장 중대한 의존 관계를 그대로 둔 채일 수 있다. 정부가 전기 장비를 조립하는 공장에 보조금을 지급한다고 가정해 보자. 보조금으로 국내 생산량이 늘고, 새 공장들은 그 일자리가 없었다면 다른 곳에서 일자리를 구했을 사람들을 고용한다. 하지만 모든 공장이 해외 공급업체 한 곳에서만 구할 수 있는 특수 부품에 의존한다면, 정작 보조금 지급의 계기가 된 바로 그 공급 차질이 발생했을 때 늘어난 생산능력을 활용하지 못할 수 있다. 이 경우 생산을 안정시키려던 정책이 같은 공급 중단에 노출된 공장의 수를 늘린 셈이 된다.\n\n제조업의 공급 충격 대응력은 대체 가능성에 어느 정도 좌우된다. 두 번째 생산업체가 부족한 부품을 만들 수 있지만, 그 업체의 부품을 쓰려면 부품이 들어가는 장비를 큰 비용을 들여 개조해야 한다고 가정해 보자. 공급 부족이 길어지면 제조업체들이 결국 장비를 개조할 시간을 확보할 수 있으므로 그 생산업체는 어느 정도 안전장치가 된다. 당장 가동을 멈출 처지에 놓인 공장에는 그 업체가 있어도 도움이 거의 되지 않는다. 반대로 구매업체들이 두 번째 부품의 적합성을 미리 검증해 두면, 생산능력이 크지 않은 공급업체라도 다른 구매업체들이 납품을 기다리는 동안 필수 생산이 계속되도록 할 수 있다.\n\n생산능력의 일부를 국내에 두자는 데에는 타당한 근거가 있다. 비상시 정부는 국내 시설과 더 수월하게 협의할 수 있고, 수요가 일정 수준 이상이면 민간 기업이 그 수요가 없을 때는 미뤘을 투자를 정당화할 수 있다. 다만 국내 시설이 자신이 보완하려는 해외 공장들과 같은 특수 투입재에 의존한다면 그 이점은 줄어든다. 그런 경우에는 독립적인 공급망을 가진 해외 업체가 공급망의 그 특정 지점에서 발생한 차질에 대비하는 데 더 나은 안전장치가 될 수 있다.\n\n실질적으로 따져 볼 문제는 핵심 연결 고리가 끊어졌을 때 생산을 얼마나 유지할 수 있느냐다. 그 답은 여유 생산능력이 어디에 있는지, 얼마나 빨리 이를 활용할 수 있는지, 그리고 그것이 대체하려는 기존 생산능력과 같은 위험에 노출되어 있는지에 달려 있다.",
+        "vocab": [
+            [
+                "consequential",
+                "중대한 결과를 낳는"
+            ],
+            [
+                "intact",
+                "그대로 유지된"
+            ],
+            [
+                "substitutability",
+                "대체 가능성"
+            ],
+            [
+                "prolonged",
+                "장기간 이어지는"
+            ],
+            [
+                "qualify",
+                "적합성을 검증해 사용을 승인하다"
+            ],
+            [
+                "defer",
+                "미루다, 연기하다"
+            ],
+            [
+                "supplement",
+                "보완하다"
+            ]
+        ],
+        "grammar": [
+            [
+                "workers who might otherwise have sought jobs elsewhere",
+                "who가 workers를 수식한다. might have sought는 실현되지 않은 조건에서 가능했던 일을 나타내고, otherwise는 ‘그 일자리가 없었다면’을 뜻한다."
+            ],
+            [
+                "the very disruption that prompted the subsidy",
+                "very가 명사 disruption 앞에서 ‘바로 그’라는 강조를 더한다. that은 prompted의 주어인 관계대명사다."
+            ],
+            [
+                "whether it is exposed to the same risks as the capacity it would replace",
+                "whether는 세 번째 간접의문문을 이끌며, 이 절도 depends on의 목적어 역할을 한다. the capacity 뒤에는 목적격 관계대명사가 생략되어 있다."
+            ]
+        ],
+        "question": "Which principle would the author most likely use to evaluate a proposal for new manufacturing capacity?",
+        "options": [
+            "Give domestic facilities priority because ease of government coordination determines continuity during disruptions.",
+            "Favor the proposal that adds the most production capacity under normal operating conditions.",
+            "Count every additional supplier as comparable protection once it demonstrates that it can make the relevant part.",
+            "Assess whether the added capacity can take over promptly and is likely to remain available during the disruption.",
+            "Favor the proposal that spreads final assembly across the greatest number of sites, regardless of where those sites obtain their inputs."
+        ],
+        "answer": 3,
+        "explanation": "정답은 D다. 첫 문단에서는 조립 공장을 늘려도 모두 같은 특수 부품 공급업체에 의존하면 공급 차질에 취약하다고 설명한다. 둘째 문단의 사전 적합성 검증은 대체 수단을 즉시 쓸 수 있어야 한다는 점을, 셋째 문단의 독립 공급망은 대체 시설이 같은 충격에 노출되는지 따져야 한다는 점을 보여 준다. A는 국내 시설과의 협의가 수월할 수 있다는 장점을 반영하지만, 국내외 시설이 같은 투입재에 의존할 때 그 이점이 약해진다는 조건을 빠뜨린다. [공급망 집중도와 다변화에 관한 OECD 배경 자료](https://www.oecd.org/en/publications/oecd-supply-chain-resilience-review_94e3a8ea-en/full-report/overview_b72339cc.html)",
+        "excerpt": ""
+    }
+]
