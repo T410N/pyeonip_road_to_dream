@@ -1,0 +1,140 @@
+[
+    {
+        "id": "2026-12-11-6604e9515779cbca",
+        "date": "2026-12-11",
+        "published": "2026-12-10",
+        "source": "The Economist",
+        "category": "디지털 보안과 암호 기술",
+        "title": "How to stave off a cryptographic crisis",
+        "koTitle": "암호 기술의 위기를 어떻게 막을 것인가",
+        "url": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
+        "access": "공식 RSS의 제목과 소개문으로 확인 · 기사 전문 미확인",
+        "summary": "이 사설은 암호 기술의 위기를 막으려면 세계가 암호화 방식을 반복해서 교체할 수 있도록 준비해야 한다고 강조한다.",
+        "passage": "When an encryption method is chosen, its immediate task is to keep information confidential. The choice also has consequences for whoever must replace that method later. A system whose components are tightly coupled to a single method can perform admirably for years, yet require a costly redesign when that method ceases to offer adequate protection. The more thoroughly an institution has optimized its operations around one method, the harder a transition may become.\n\nImagine a hospital network that adopts a new encryption method for exchanging records. Its central servers can be updated quickly, but several clinics still rely on devices that cannot handle the replacement. Were the network to withdraw support for the old method overnight, staff at those clinics could lose access to records they need. Keeping the old method available indefinitely, however, would leave some communications reliant on protection that the network has already judged inadequate. What looked like a single procurement decision has become a coordination problem involving equipment, vendors and clinical routines.\n\nDesigning for replacement entails costs of its own. Requiring every device to support numerous alternatives could enlarge the testing burden, and prolonged coexistence between old and new methods could make it unclear when a transition is genuinely complete. The relevant flexibility lies in knowing where a method is used, testing a successor under realistic conditions and coordinating the retirement of obsolete components. A transition plan gains credibility when the people responsible for service continuity can rehearse their part in it.\n\nAn institution that rehearses a transition while its current system still works can discover dependencies while it has time to address them. The payoff comes when a replacement is needed and the institution can make the change without forcing its staff to improvise under pressure.",
+        "translation": "암호화 방식을 선택할 때 그 방식이 당장 해야 할 일은 정보의 기밀성을 지키는 것이다. 그 선택은 나중에 해당 방식을 교체해야 하는 사람에게도 영향을 미친다. 여러 구성 요소가 하나의 방식에 긴밀하게 얽힌 시스템은 수년간 훌륭하게 작동할 수 있지만, 그 방식이 더 이상 충분한 보호를 제공하지 못하면 비용이 많이 드는 재설계가 필요할 수 있다. 기관이 한 가지 방식에 맞춰 운영을 철저히 최적화할수록 전환은 더 어려워질 수 있다.\n\n의료 기록을 주고받기 위해 새 암호화 방식을 도입하는 병원 네트워크를 상상해 보자. 중앙 서버는 빠르게 업데이트할 수 있지만, 몇몇 의원은 여전히 새 방식을 처리할 수 없는 기기에 의존하고 있다. 네트워크가 기존 방식에 대한 지원을 하루아침에 중단한다면, 해당 의원의 직원들은 필요한 기록에 접근하지 못할 수 있다. 그러나 기존 방식을 기한 없이 계속 사용할 수 있게 두면, 일부 통신은 네트워크가 이미 불충분하다고 판단한 보호 방식에 계속 의존하게 된다. 한 번의 조달 결정으로 보였던 일이 장비와 공급업체, 진료 절차가 얽힌 조율 문제로 바뀐 것이다.\n\n교체를 염두에 둔 설계에도 그에 따른 비용이 든다. 모든 기기에 여러 대안을 지원하도록 요구하면 시험 부담이 커질 수 있고, 기존 방식과 새 방식이 오랫동안 공존하면 전환이 실제로 언제 완료됐는지 판단하기 어려워질 수 있다. 이때 필요한 유연성은 기존 방식이 어디에 쓰이는지 파악하고, 후속 방식을 실제와 유사한 조건에서 시험하며, 낡은 구성 요소의 퇴출을 조율하는 데서 나온다. 서비스가 중단되지 않도록 책임지는 사람들이 자기 역할을 미리 연습할 수 있을 때 전환 계획은 더 신뢰할 만해진다.\n\n현재 시스템이 아직 작동하는 동안 전환을 연습하는 기관은 문제를 해결할 시간적 여유가 있을 때 의존 관계를 발견할 수 있다. 실제로 교체가 필요해졌을 때 직원들에게 압박 속에서 임기응변을 요구하지 않고도 전환할 수 있다면, 그 준비의 효과가 드러난다.",
+        "vocab": [
+            [
+                "confidential",
+                "기밀이 유지되는"
+            ],
+            [
+                "tightly coupled",
+                "긴밀하게 연결된"
+            ],
+            [
+                "procurement",
+                "조달"
+            ],
+            [
+                "entails",
+                "수반한다"
+            ],
+            [
+                "coexistence",
+                "공존"
+            ],
+            [
+                "obsolete",
+                "낡아 더 이상 적합하지 않은"
+            ],
+            [
+                "improvise",
+                "임기응변으로 대처하다"
+            ]
+        ],
+        "grammar": [
+            [
+                "The more thoroughly an institution has optimized its operations around one method, the harder a transition may become.",
+                "‘the + 비교급, the + 비교급’ 구문으로, 최적화의 정도가 클수록 전환의 어려움도 커질 수 있음을 나타낸다."
+            ],
+            [
+                "Were the network to withdraw support for the old method overnight",
+                "‘If the network were to withdraw’에서 if를 생략하고 were를 주어 앞으로 보낸 가정법 도치다."
+            ],
+            [
+                "that the network has already judged inadequate",
+                "that은 선행사 protection을 가리키는 목적격 관계대명사다. inadequate는 ‘judge + 목적어 + 형용사’ 구조에서 목적격 보어다."
+            ]
+        ],
+        "question": "Which policy would the author most likely endorse for the hypothetical hospital network?",
+        "options": [
+            "Require every device to support as many encryption methods as possible before any transition begins.",
+            "Keep the old method available indefinitely to preserve access across clinics.",
+            "Identify dependencies in advance and coordinate the withdrawal of the old method around realistic tests.",
+            "Withdraw the old method as soon as the central servers are ready for the replacement.",
+            "Delay transition planning until the current method no longer provides adequate protection."
+        ],
+        "answer": 2,
+        "explanation": "정답은 ③이다. 중앙 서버와 의원의 기기는 교체 준비 속도가 다르므로, 양쪽의 의존 관계를 미리 파악하고 교체 일정을 조율해야 기록 접근을 유지하면서 구형 방식을 퇴출할 수 있다. ②는 서비스 연속성이라는 실제 문제를 짚지만, 구형 방식을 무기한 유지하면 이미 불충분하다고 판단한 보호에 일부 통신이 계속 의존한다는 점을 놓친다. 배경 자료는 미국 국립표준기술연구소의 암호 전환 안내다. [NIST Crypto Agility](https://csrc.nist.gov/Projects/crypto-agility)",
+        "excerpt": ""
+    },
+    {
+        "id": "2026-12-11-61d9687450b8e5b4",
+        "date": "2026-12-11",
+        "published": "2026-12-10",
+        "source": "The Economist",
+        "category": "미국 산업정책과 영화 보조금",
+        "title": "Hollywood wants a handout from Congress",
+        "koTitle": "할리우드가 미 의회에 재정 지원을 요구하다",
+        "url": "https://www.economist.com/united-states/2026/12/10/hollywood-wants-a-handout-from-congress",
+        "access": "공식 RSS의 제목과 소개문으로 확인 · 기사 전문 미확인",
+        "summary": "할리우드가 미국 의회에 재정 지원을 원한다. 이 기사의 공개 소개는 영화 제작 보조금이 세계적으로 널리 쓰이고 있다는 배경을 짚는다.",
+        "passage": "A film subsidy can be locally attractive even when the competition it sets in motion is collectively wasteful. To see why, imagine two regions with equally suitable locations and crews capable of handling the same production. If one region offers a rebate, a studio may move its shoot there. Officials can then point to hotel bookings and wages that their region would otherwise have missed. Yet if the studio would have made the same film in either region, the subsidy may have changed only where the spending occurred.\n\nOnce the second region responds with its own rebate, each government has a reason to fear unilateral restraint. A region that stops bidding may lose work while its rival continues to subsidize it. The studio, meanwhile, has little reason to disclose the smallest payment that would induce it to move. Indeed, even a studio that already prefers one location can benefit from making its choice appear finely balanced. Visible activity therefore offers an unreliable guide to how much of that activity public money actually secured.\n\nThere is a stronger case for an incentive where a region lacks a production base but could sustain one once enough employers and workers are present. A temporary subsidy might help overcome the initial reluctance of each group to commit before the other does. Whether that argument holds depends on what happens after the subsidy expires. If crews can find steady work and suppliers can serve several clients, the initial expense may have built capacity that endures. If each new production requires another payment, the government has weaker grounds for claiming that the industry can sustain itself.\n\nThe distinction matters because both policies can yield the same photograph of a busy set. Evaluating them requires asking what the producer would have done without public support and what businesses can continue to do after it ends.",
+        "translation": "영화 제작 보조금은 그로 인해 시작된 경쟁이 지역 전체로 보면 낭비일 때에도 개별 지역에는 매력적일 수 있다. 그 이유를 알아보기 위해 촬영지 조건이 똑같이 좋고 같은 작품을 맡을 수 있는 제작 인력이 있는 두 지역을 상상해 보자. 한 지역이 제작비 일부를 돌려주겠다고 하면 영화사는 촬영을 그곳으로 옮길 수 있다. 그러면 지역 당국은 지원이 없었다면 얻지 못했을 호텔 예약과 임금 소득을 성과로 내세울 수 있다. 그러나 영화사가 어느 지역에서든 같은 영화를 만들었을 것이라면, 보조금은 지출이 이루어진 장소만 바꾸었을 수 있다.\n\n두 번째 지역도 자체 지원금으로 대응하면, 각 정부에는 혼자 지원 경쟁에서 물러서기를 꺼릴 이유가 생긴다. 한 지역이 지원금 제시를 중단하면 경쟁 지역은 계속 보조금을 지급하는 상황에서 제작 일감을 잃을 수 있다. 한편 영화사에는 촬영지를 옮기게 할 최소 지원액을 공개할 이유가 거의 없다. 실제로 이미 한 곳을 선호하는 영화사조차 두 지역을 두고 아슬아슬하게 저울질하는 듯 보이면 이득을 얻을 수 있다. 따라서 눈에 보이는 제작 활동만으로는 그중 얼마나 많은 부분을 공공 자금이 실제로 유치했는지 판단하기 어렵다.\n\n아직 제작 기반은 없지만 고용주와 인력이 충분히 모이면 그 기반을 유지할 수 있는 지역이라면 지원책에 더 설득력이 있다. 한시적 보조금은 상대가 먼저 나서기 전에는 어느 쪽도 선뜻 참여하려 하지 않는 초기 상황을 극복하는 데 도움이 될 수 있다. 이 논리가 성립하는지는 보조금이 끝난 뒤 무슨 일이 일어나는가에 달려 있다. 제작 인력이 꾸준히 일감을 찾고 공급업체가 여러 고객사와 거래할 수 있다면, 초기 지출로 오래 유지되는 제작 역량을 구축했을 수 있다. 새 작품마다 다시 지원금을 줘야 한다면, 정부가 그 산업이 자립할 수 있다고 주장할 근거는 약해진다.\n\n두 정책 모두 분주한 촬영 현장을 담은 똑같은 사진을 만들어낼 수 있기에 이 구분은 중요하다. 두 정책을 평가하려면 공적 지원이 없었다면 제작사가 어떻게 행동했을지, 그리고 지원이 끝난 뒤에도 기업들이 무엇을 계속할 수 있을지 물어야 한다.",
+        "vocab": [
+            [
+                "sets in motion",
+                "촉발한다"
+            ],
+            [
+                "rebate",
+                "지출액 일부를 돌려주는 환급금"
+            ],
+            [
+                "unilateral restraint",
+                "한쪽만 자제하는 것"
+            ],
+            [
+                "induce",
+                "유도하다"
+            ],
+            [
+                "finely balanced",
+                "어느 쪽으로도 쉽게 기울지 않는"
+            ],
+            [
+                "reluctance",
+                "꺼림, 주저함"
+            ],
+            [
+                "endures",
+                "오래 지속된다"
+            ]
+        ],
+        "grammar": [
+            [
+                "that their region would otherwise have missed",
+                "that은 hotel bookings and wages를 수식하는 관계절을 이끈다. ‘would otherwise have missed’는 지원으로 촬영을 유치하지 못했다면 놓쳤을 성과를 나타낸다."
+            ],
+            [
+                "Whether that argument holds depends on what happens after the subsidy expires.",
+                "Whether가 이끄는 명사절이 주어이며 ‘그 논리가 성립하는지’를 뜻한다. what절은 전치사 on의 목적어다."
+            ],
+            [
+                "what the producer would have done without public support",
+                "what이 이끄는 간접의문문이다. ‘would have done’과 ‘without public support’가 결합해 지원이 없었다는 가정 아래 제작사의 행동을 묻는다."
+            ]
+        ],
+        "question": "Which finding would most directly strengthen the case for a temporary film subsidy under the author's reasoning?",
+        "options": [
+            "A studio chooses the region offering the highest rebate despite having already secured financing.",
+            "Hotels report increased bookings while a subsidized production is filming.",
+            "A neighboring region raises its rebate after losing a production.",
+            "After the subsidy ends, local crews find steady work and suppliers retain several clients.",
+            "Production resumes at the same pace whenever the government renews its payments."
+        ],
+        "answer": 3,
+        "explanation": "정답은 ④이다. 셋째 문단에서 한시적 지원의 성패는 지원이 끝난 뒤에도 제작 인력과 공급업체가 꾸준히 일감을 확보할 수 있는지에 달려 있다. ②의 호텔 예약 증가는 촬영이 지역에 가져온 단기 효과를 보여 주지만, 촬영을 다른 지역에서 옮겨 온 것인지 자립할 제작 기반을 만든 것인지는 판별해 주지 않는다. 배경 자료는 입지에 영향을 주는 생산·투자 인센티브를 다룬 OECD 보고서다. [OECD Global Investment Outlook](https://www.oecd.org/en/publications/global-investment-outlook_77e85b04-en/full-report/investment-responses-to-policy-uncertainty_157b2ecf.html)",
+        "excerpt": ""
+    }
+]
