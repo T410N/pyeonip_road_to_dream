@@ -1,0 +1,132 @@
+[
+    {
+        "id": "2026-12-13-39c532a05802bc4f",
+        "date": "2026-12-13",
+        "published": "2026-12-12",
+        "source": "The Economist",
+        "category": "미국 정치·예산 협상",
+        "title": "A budget brawl exposed deep divides among Republicans",
+        "koTitle": "예산 격돌로 드러난 미국 공화당의 깊은 분열",
+        "url": "https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
+        "access": "공식 RSS의 제목과 소개문으로 확인 · 기사 전문 미확인",
+        "summary": "미국 의회는 연방정부 셧다운을 피했지만, 예산을 둘러싼 공화당 내부의 깊은 분열이 드러났다. 이코노미스트는 더 큰 예산 갈등이 다가오고 있으며, 그 협상에서는 민주당이 우위를 점할 것으로 내다본다.",
+        "passage": "When legislators face a deadline for funding public agencies, a temporary extension can attract votes from factions that disagree sharply about spending. The immediate question is whether public services should continue while negotiations proceed. A legislator can answer yes while opposing almost every provision that another supporter hopes to see in the eventual budget. A broad vote for an extension can therefore coexist with a remarkably narrow area of substantive agreement.\n\nConsider a hypothetical legislature in which one faction demands lower overall spending and another insists on protecting a costly program. Both endorse an extension because both expect to incur public blame if services are interrupted. Their agreement, however, rests on a shared aversion to disruption. Once they return to the budget itself, the very provision that makes the bill acceptable to one faction may render it untenable to the other. If neither can assemble a majority on its own, a rival bloc whose votes were previously dispensable may be able to demand concessions.\n\nThere are circumstances in which postponement helps. A new revenue forecast might narrow the disagreement, or negotiators might discover a combination of policies that lets each faction claim a meaningful gain. For extra time to have that effect, however, something must change in what the parties know or what they can credibly offer. Where positions are already well understood and compromise would alienate each faction's supporters, delay leaves the central obstacles in place. It may even give the rival bloc time to coordinate its demands.\n\nWhat matters, then, is the kind of agreement that legislators manage to reach. A vote that averts an immediate disruption demonstrates a capacity to act on a shared short-term interest. Whether the same coalition can agree on who should bear the costs of a durable settlement remains an open question.",
+        "translation": "의원들이 공공기관의 예산 시한에 직면하면, 지출을 두고 첨예하게 대립하는 계파들도 임시 연장안에는 찬성할 수 있다. 당면한 문제는 협상이 진행되는 동안 공공 서비스를 계속 제공할지 여부다. 한 의원은 연장안에 찬성한 다른 의원이 최종 예산안에 넣고 싶어 하는 조항 거의 전부에 반대하면서도, 서비스는 계속되어야 한다고 답할 수 있다. 따라서 임시 연장안이 폭넓은 지지를 받아도 실질적으로 합의한 범위는 놀라울 만큼 좁을 수 있다.\n\n한 계파는 총지출을 줄이라고 요구하고 다른 계파는 비용이 많이 드는 한 사업을 반드시 지켜야 한다고 주장하는 가상의 의회를 생각해 보자. 두 계파 모두 서비스가 중단되면 여론의 비난을 받을 것으로 예상하기 때문에 연장안에 찬성한다. 그러나 이 합의의 토대는 서비스 중단을 피하고 싶다는 공통된 바람이다. 예산안 자체를 다시 논의하기 시작하면, 한 계파가 예산안을 받아들일 수 있게 해 주는 바로 그 조항 때문에 다른 계파는 예산안을 받아들일 수 없게 될 수 있다. 어느 계파도 독자적으로 과반을 확보하지 못하면, 이전에는 표를 얻을 필요가 없었던 경쟁 정치 세력이 양보를 요구할 수 있다.\n\n협상을 미루는 것이 도움이 되는 경우도 있다. 새로운 세입 전망이 이견을 좁혀 줄 수도 있고, 협상 당사자들이 각 계파에 실질적인 성과를 안겨 줄 정책 조합을 찾아낼 수도 있다. 하지만 추가 시간이 그런 효과를 내려면 당사자들이 알고 있는 정보나 실제 이행을 약속하며 내놓을 수 있는 제안에 변화가 있어야 한다. 서로의 입장을 이미 잘 알고 타협이 각 계파의 지지층을 등 돌리게 할 상황이라면, 협상을 미뤄도 핵심 장애물은 그대로 남는다. 오히려 경쟁 세력이 요구 사항을 조율할 시간을 벌 수도 있다.\n\n따라서 중요한 것은 의원들이 어떤 합의를 이뤘느냐다. 임박한 서비스 중단을 막는 표결은 의원들이 단기적으로 공유하는 이익을 위해 행동할 수 있음을 보여 준다. 같은 연합이 지속 가능한 합의의 비용을 누가 부담할지까지 뜻을 모을 수 있을지는 여전히 알 수 없다.",
+        "vocab": [
+            [
+                "substantive agreement",
+                "실질적 합의"
+            ],
+            [
+                "incur public blame",
+                "여론의 비난을 받다"
+            ],
+            [
+                "aversion",
+                "꺼리는 마음, 회피하려는 성향"
+            ],
+            [
+                "untenable",
+                "유지하거나 받아들이기 어려운"
+            ],
+            [
+                "dispensable",
+                "없어도 되는"
+            ],
+            [
+                "alienate",
+                "등을 돌리게 하다"
+            ]
+        ],
+        "grammar": [
+            [
+                "while opposing almost every provision that another supporter hopes to see in the eventual budget",
+                "while 뒤의 현재분사 opposing은 주절 주어 A legislator의 동시 행동을 나타낸다. that은 provision을 수식하는 목적격 관계대명사다."
+            ],
+            [
+                "the very provision that makes the bill acceptable to one faction may render it untenable to the other",
+                "the very는 ‘바로 그’라는 뜻으로 provision을 강조한다. render는 목적어 it과 목적격 보어 untenable을 취하며, it은 the bill을 가리킨다."
+            ],
+            [
+                "For extra time to have that effect",
+                "for가 to부정사의 의미상 주어 extra time을 이끈다. 문장 앞의 이 구는 ‘추가 시간이 그런 효과를 내려면’이라는 조건을 제시한다."
+            ]
+        ],
+        "question": "Which statement best captures what the passage implies about broad support for a temporary funding extension?",
+        "options": [
+            "The agreement makes a lasting compromise more likely because the same incentive will continue to unite the factions.",
+            "The agreement shows that the legislature has already resolved its main dispute over how public money should be allocated.",
+            "The agreement can reflect a shared desire to keep services running even when the factions still disagree over the eventual budget.",
+            "The agreement leaves rival blocs with less leverage because the factions that supported it can reliably pass a final budget together.",
+            "The agreement can relieve immediate pressure only if negotiators first receive new information about expected revenue."
+        ],
+        "answer": 2,
+        "explanation": "정답은 C다. 가상의 두 계파는 서비스 중단으로 비난받을 가능성을 줄이기 위해 함께 연장안에 찬성하지만, 최종 예산안에서는 한쪽에 꼭 필요한 조항이 다른 쪽에 수용 불가능한 조건이 될 수 있다. A는 당장의 공동 행동을 가능하게 한 동기가 장기 협상에서도 그대로 작용한다고 가정한다. 지문은 추가 시간이 타협에 도움이 되려면 새로운 정보나 신뢰할 만한 제안이 필요하다고 설명한다. [미국 의회조사국의 임시 예산 설명](https://www.everycrsreport.com/reports/R48731.html)",
+        "excerpt": ""
+    },
+    {
+        "id": "2026-12-13-cbaab4712f205250",
+        "date": "2026-12-13",
+        "published": "2026-10-18",
+        "source": "The Economist",
+        "category": "AI 산업·투자 금융",
+        "title": "The AI industry’s gigantic debts are making investors nervous",
+        "koTitle": "AI 업계의 막대한 부채에 불안해하는 투자자들",
+        "url": "https://www.economist.com/business/2026/10/18/the-ai-industrys-gigantic-debts-are-making-investors-nervous",
+        "access": "공식 RSS의 제목과 소개문으로 확인 · 기사 전문 미확인",
+        "summary": "이코노미스트는 AI 업계의 막대한 부채가 투자자들을 불안하게 한다고 전한다. 업계가 급격한 침체를 맞을 경우 그 손실을 결국 누가 떠안게 될지 묻는다.",
+        "passage": "A technology can become indispensable long before the infrastructure built to support it generates enough revenue to repay its lenders. For a developer financing an AI data centre, the relevant question is how much customers will pay for computing capacity and when those payments will arrive. A steady increase in the use of AI can coexist with falling prices for computing services, especially if suppliers have collectively built more capacity than customers need at prevailing prices.\n\nSuppose two developers build comparable facilities. One leases most of its capacity to a single customer under a long-term contract. The other rents capacity to many customers who can leave at short notice. The first developer appears to have the more predictable income, provided that its tenant remains solvent. Should that tenant fail, however, much of the developer's expected revenue could disappear at once. The second developer is less exposed to any one customer's failure, yet it could still face a shortfall if an industry-wide glut allowed customers to demand lower prices simultaneously.\n\nBorrowing can make construction possible when anticipated earnings are too far in the future to cover today's costs. The difficulty is that payments to lenders fall due on a schedule that can diverge sharply from the timing of those earnings. If revenue disappoints, shareholders generally absorb losses first. Lenders may also lose money if the developer cannot meet its obligations and the facility fetches too little in a sale to cover the outstanding debt. A building designed for a particular use may be worth considerably less to a buyer if competing facilities are already struggling to find tenants.\n\nEnthusiasm about what AI can do thus settles only part of the investment question. Whether a project can survive a downturn also depends on who has promised to pay, how dependable those promises are, and what the assets would be worth if those promises failed.",
+        "translation": "어떤 기술은 그 기술을 뒷받침하는 인프라에서 대출금을 갚을 만큼의 매출이 나오기 훨씬 전에 필수적인 기술이 될 수 있다. AI 데이터센터를 짓기 위해 자금을 조달하는 개발업체에 중요한 것은 고객이 컴퓨팅 용량에 얼마를 지불할지, 그리고 대금이 언제 들어올지다. AI 사용량이 꾸준히 늘어도 컴퓨팅 서비스 가격은 떨어질 수 있다. 특히 공급업체들이 당시 가격에서 고객이 필요로 하는 수준을 넘어서는 용량을 구축했을 때 그렇다.\n\n두 개발업체가 비슷한 시설을 짓는다고 가정해 보자. 한 업체는 장기 계약을 맺은 고객 한 곳에 용량 대부분을 임대한다. 다른 업체는 짧은 사전 통지만으로 계약을 끝낼 수 있는 여러 고객에게 용량을 임대한다. 첫 번째 업체의 수입은 임차 고객이 지급 능력을 유지하는 한 더 예측하기 쉬워 보인다. 하지만 그 고객이 도산하면 개발업체가 기대했던 매출의 상당 부분이 한꺼번에 사라질 수 있다. 두 번째 업체는 개별 고객의 도산에 따른 위험이 더 작지만, 업계 전반에 공급 과잉이 생겨 고객들이 일제히 가격 인하를 요구할 수 있게 되면 이 업체도 수입 부족에 직면할 수 있다.\n\n예상 수익이 들어올 시점이 너무 멀어 당장의 비용을 충당할 수 없을 때, 차입은 건설을 가능하게 한다. 문제는 대출금 상환 일정이 그 수익이 들어오는 시점과 크게 어긋날 수 있다는 데 있다. 매출이 기대에 못 미치면 일반적으로 주주가 먼저 손실을 부담한다. 개발업체가 채무를 이행하지 못하고 시설의 매각 대금도 남은 부채를 갚기에 부족하면 대출기관 역시 손실을 입을 수 있다. 특정 용도에 맞춰 설계한 건물은 경쟁 시설들마저 임차인을 구하는 데 어려움을 겪는다면 매수자에게 훨씬 낮은 가치를 지닐 수 있다.\n\n따라서 AI의 가능성에 대한 기대만으로는 투자 판단에 필요한 질문의 일부에만 답할 수 있다. 사업이 침체를 견딜 수 있을지는 누가 대금을 내기로 했는지, 그 약속을 얼마나 믿을 수 있는지, 약속이 지켜지지 않을 경우 자산이 얼마의 가치를 지닐지에도 달려 있다.",
+        "vocab": [
+            [
+                "prevailing prices",
+                "당시 시장에서 형성된 가격"
+            ],
+            [
+                "solvent",
+                "채무를 이행할 지급 능력이 있는"
+            ],
+            [
+                "shortfall",
+                "필요한 금액에 못 미치는 부족분"
+            ],
+            [
+                "glut",
+                "공급 과잉"
+            ],
+            [
+                "fall due",
+                "지급 기한이 돌아오다"
+            ],
+            [
+                "outstanding debt",
+                "아직 상환하지 않은 부채"
+            ]
+        ],
+        "grammar": [
+            [
+                "provided that its tenant remains solvent",
+                "provided that은 ‘~한다는 조건에서, ~하는 한’을 뜻하는 접속 표현이다. 임차 고객의 지급 능력이 유지되어야 수입 예측이 가능하다는 조건을 붙인다."
+            ],
+            [
+                "Should that tenant fail",
+                "If that tenant should fail에서 if를 생략하고 should를 주어 앞으로 옮긴 조건절이다. 여기서 fail은 임차 고객이 도산하는 상황을 가리킨다."
+            ],
+            [
+                "the facility fetches too little in a sale to cover the outstanding debt",
+                "too little … to부정사는 ‘~하기에 너무 적다’를 뜻한다. fetches는 시설이 매각될 때 얼마의 대금을 받는지를 나타낸다."
+            ]
+        ],
+        "question": "What can be inferred about the long-term lease in the hypothetical example?",
+        "options": [
+            "It ensures that rising AI usage will translate into sufficient revenue to repay the developer's lenders.",
+            "It makes the first developer more vulnerable overall because serving many customers protects the second developer from price pressure.",
+            "It makes the facility easier to sell because a long-term tenant guarantees demand from prospective buyers.",
+            "It can stabilize projected income while leaving the developer exposed to a severe loss if its principal customer fails.",
+            "It shifts losses from shareholders to lenders as soon as the tenant misses a payment."
+        ],
+        "answer": 3,
+        "explanation": "정답은 D다. 한 고객과 맺은 장기 계약은 그 고객이 지급 능력을 유지하는 동안 수입을 예측하기 쉽게 해 주지만, 고객이 도산하면 예상 매출의 상당 부분이 한꺼번에 사라질 수 있다. B는 여러 고객에게 임대할 때 개별 고객의 도산 위험이 줄어드는 점을 포착하지만, 두 번째 업체도 업계 전반의 공급 과잉으로 고객들이 동시에 가격 인하를 요구하면 수입이 부족해질 수 있다. 두 업체의 전반적인 위험 순위는 지문에서 단정할 수 없다. [미국 연방준비제도의 금융안정 보고서](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf#page=31)",
+        "excerpt": ""
+    }
+]
