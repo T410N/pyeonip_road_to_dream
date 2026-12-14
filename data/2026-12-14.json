@@ -1,0 +1,156 @@
+[
+    {
+        "id": "2026-12-14-d0fd84f297c00fcb",
+        "date": "2026-12-14",
+        "published": "2026-12-13",
+        "source": "The Economist",
+        "category": "인공지능·과학기술",
+        "title": "When will AI start improving itself recursively?",
+        "koTitle": "AI는 언제부터 스스로를 재귀적으로 개선할 수 있을까?",
+        "url": "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
+        "access": "공식 RSS의 제목과 소개문으로 확인 · 기사 전문 미확인",
+        "summary": "AI가 자기 자신을 개선하고, 그렇게 향상된 능력을 활용해 다시 자신을 개선하는 단계에 언제 도달할지를 두고 이 분야 최대 학술대회에 참석한 연구자들 사이에서도 의견이 갈리고 있다.",
+        "passage": "The prospect of an artificial intelligence system capable of improving itself derives much of its fascination from a deceptively simple proposition. If an increase in intelligence facilitates further increases in intelligence, the pace of technological progress might eventually cease to depend on the ingenuity of human researchers. Yet the plausibility of this proposition hinges on what, precisely, the initial improvement enables the system to do.\n\nSuppose that a program devised a more economical way of processing information. Its successor might consequently perform familiar tasks with considerably fewer resources. Whether this economy would make the successor more adept at discovering further economies, however, is an altogether different question. An improvement in the performance of a particular task need not confer a corresponding advantage in the investigation of how that task might be improved.\n\nEven where such an advantage exists, the rate at which it can be exploited may be constrained by factors external to the system. A program might generate an abundance of promising conjectures while remaining dependent on costly experiments to discriminate among them. Were the production of conjectures to become virtually instantaneous, the time required to establish their validity could still impose a substantial limit on progress.\n\nAdmittedly, an ingenious system might devise more efficient experiments or learn to discard unpromising proposals before testing them. This possibility makes it premature to regard any particular constraint as permanent. It also clarifies what would constitute persuasive evidence of an accelerating process. Researchers would need to establish that successive improvements systematically enhance the capacity to obtain subsequent improvements, taking into account the resources consumed in verifying them. A spectacular advance in a familiar task, however impressive in isolation, would leave that central question unresolved.",
+        "translation": "스스로를 개선할 수 있는 인공지능 시스템이라는 전망이 그토록 매혹적인 이유는 상당 부분 겉보기에는 단순한 명제에 있다. 지능의 향상이 추가적인 지능 향상을 촉진한다면 기술 발전의 속도는 언젠가 인간 연구자들의 독창성에 의존하지 않게 될 수도 있다. 그러나 이 명제의 타당성은 최초의 개선으로 시스템이 정확히 무엇을 할 수 있게 되는지에 달려 있다.\n\n어떤 프로그램이 정보를 더욱 경제적으로 처리하는 방법을 고안했다고 가정해 보자. 그 결과 후속 프로그램은 훨씬 적은 자원으로 익숙한 작업을 수행할 수 있을 것이다. 그러나 이러한 자원 절감 덕분에 후속 프로그램이 추가적인 절감 방법을 찾아내는 데도 더 능숙해질지는 전혀 다른 문제다. 특정 작업의 수행 능력이 향상되더라도 그 작업을 어떻게 개선할 수 있는지 연구하는 능력에서 그에 상응하는 이점이 생기는 것은 아니다.\n\n그러한 이점이 존재하는 경우에도 이를 활용할 수 있는 속도는 시스템 외부의 요인에 의해 제약받을 수 있다. 프로그램은 유망한 가설을 풍부하게 만들어 내면서도 그중에서 타당한 것을 가려내기 위해 여전히 비용이 많이 드는 실험에 의존할 수 있다. 가설을 만드는 일이 사실상 순식간에 이루어지더라도 그 타당성을 입증하는 데 필요한 시간은 여전히 발전 속도에 상당한 제약을 가할 수 있다.\n\n물론 독창적인 시스템이라면 더욱 효율적인 실험을 고안하거나 가망이 없는 제안을 검증하기 전에 걸러 내는 법을 배울 수도 있다. 이러한 가능성을 고려하면 특정 제약을 영구적인 것으로 간주하는 것은 시기상조다. 동시에 이 가능성은 무엇이 발전 과정의 가속을 보여 주는 설득력 있는 증거가 될지도 분명히 해 준다. 연구자들은 개선 사항을 검증하는 데 소비되는 자원까지 고려하여, 연속적인 개선이 이후의 개선을 이루어 내는 능력을 체계적으로 향상시킨다는 사실을 입증해야 할 것이다. 익숙한 작업에서 이루어진 획기적인 발전은 그 자체로 아무리 인상적이더라도 이러한 핵심 의문을 해결하지 못할 것이다.",
+        "vocab": [
+            [
+                "deceptively",
+                "겉보기와 달리, 착각을 불러일으킬 정도로"
+            ],
+            [
+                "ingenuity",
+                "독창성, 기발한 문제 해결 능력"
+            ],
+            [
+                "hinges on",
+                "~에 달려 있다"
+            ],
+            [
+                "adept at",
+                "~에 능숙한"
+            ],
+            [
+                "confer",
+                "부여하다, 제공하다"
+            ],
+            [
+                "conjectures",
+                "가설, 추측"
+            ],
+            [
+                "discriminate among",
+                "여러 대상의 차이를 식별하다, 가려내다"
+            ],
+            [
+                "premature",
+                "시기상조인, 성급한"
+            ]
+        ],
+        "grammar": [
+            [
+                "Whether this economy would make the successor more adept at discovering further economies, however, is an altogether different question.",
+                "Whether가 이끄는 명사절 전체가 주어이며 단수 동사 is를 취한다. 중간에 삽입된 however는 앞 문장과의 논리적 대조를 나타낸다."
+            ],
+            [
+                "need not confer a corresponding advantage",
+                "need not 뒤에 동사원형이 오는 조동사 구문이다. 여기서는 반드시 그에 상응하는 이점을 가져오는 것은 아니라는 의미로 필연성을 부정한다."
+            ],
+            [
+                "Were the production of conjectures to become virtually instantaneous",
+                "If the production of conjectures were to become에서 if를 생략하고 were를 주어 앞으로 도치한 가정법 구문이다. 실현 여부가 불확실한 상황을 가정한다."
+            ],
+            [
+                "however impressive in isolation",
+                "however 뒤에 형용사가 오는 양보 구문으로, however impressive it might be in isolation에서 주어와 동사가 생략된 형태다. 그 자체로 아무리 인상적이더라도라는 의미다."
+            ]
+        ],
+        "question": "Which of the following findings would most strongly support the possibility of accelerating recursive self-improvement as conceived in the passage?",
+        "options": [
+            "Each successive system performs a familiar classification task with less computational expenditure.",
+            "A system independently produces a solution that human researchers had previously overlooked.",
+            "Under a fixed resource budget, successive systems take progressively less time to develop and validate their successors.",
+            "The number of hypotheses a system generates increases substantially while its experimental capacity remains unchanged.",
+            "A system achieves exceptional accuracy after researchers supply it with a substantially larger collection of training materials."
+        ],
+        "answer": 2,
+        "explanation": "정답은 ③이다. 필자는 개선된 AI가 후속 개선을 이루어 내는 능력까지 높이고, 그 과정에서 검증 비용을 포함한 자원 소비도 고려해야 한다고 주장한다. ③은 동일한 자원 조건에서 각 세대가 다음 세대를 개발하고 검증하는 데 걸리는 시간이 줄어든다는 점에서 이러한 기준을 충족한다. ①은 기존 작업의 효율성이 높아졌음을 보여 주지만, 추가적인 개선을 발견하는 능력까지 향상되었는지는 입증하지 못한다. ④ 역시 가설 생성 능력만 측정하므로 검증 단계의 제약을 해결하지 못한다.",
+        "excerpt": ""
+    },
+    {
+        "id": "2026-12-14-0f2ee5b267253345",
+        "date": "2026-12-14",
+        "published": "2026-10-04",
+        "source": "The Economist",
+        "category": "미국 정치·선거제도",
+        "title": "When gerrymandering meets a blue wave",
+        "koTitle": "게리맨더링이 민주당 돌풍을 만날 때",
+        "url": "https://www.economist.com/united-states/2026/10/04/when-gerrymandering-meets-a-blue-wave",
+        "access": "공식 RSS의 제목과 소개문으로 확인 · 기사 전문 미확인",
+        "summary": "미국 공화당의 선거구 재획정 시도가 민주당 지지세가 크게 확산되는 상황과 맞물릴 때 나타나는 예상 밖의 결과를 다룬다.",
+        "passage": "A party entrusted with drawing electoral boundaries might reasonably assume that the more districts it can arrange to win, the greater its political security. The difficulty with this reasoning is that the number of seats a party expects to capture under prevailing conditions may be a poor measure of its ability to withstand a change in those conditions.\n\nImagine a party whose supporters are concentrated in several constituencies where its candidates enjoy overwhelming majorities. By transferring some of these voters to neighbouring districts, the party could render previously uncompetitive contests winnable. Provided that electoral preferences remained sufficiently stable, the redistribution would allow the party to secure additional seats without attracting a single new supporter.\n\nThe apparent efficiency of this arrangement conceals a vulnerability. In relinquishing votes that seemed superfluous, the party would also surrender part of its protection against an adverse shift in public sentiment. If dissatisfaction with the party were widespread, several of its newly competitive districts might fall to the opposition simultaneously. Even some of its former strongholds could become precarious. The very similarity of the margins that made the arrangement attractive would expose numerous candidates to a common risk.\n\nOne might object that electoral preferences seldom change uniformly across constituencies. Indeed, local circumstances could insulate particular candidates from a broader political movement. Yet this qualification offers little reassurance to a party whose calculations depend on accurately anticipating where such exceptions will occur. The more thoroughly it has distributed its electoral reserves, the less latitude it may have for errors of judgment.\n\nConsequently, the merits of a proposed electoral map depend partly on the range of political circumstances against which it is assessed. A map that promises an exceptional return under favourable conditions may prove remarkably fragile under circumstances that, when the boundaries were drawn, appeared too remote to warrant serious consideration.",
+        "translation": "선거구 경계를 정하는 권한을 맡은 정당은 자신이 승리할 수 있도록 설계한 선거구가 많을수록 정치적으로 더욱 안정적일 것이라고 생각할 법하다. 이러한 추론의 문제점은 현재의 여건에서 정당이 확보할 것으로 예상하는 의석수가 그러한 여건의 변화를 견뎌 낼 능력을 제대로 보여 주지 못할 수 있다는 데 있다.\n\n지지자들이 여러 선거구에 집중되어 있어 해당 지역 후보들이 압도적인 다수를 확보하고 있는 정당을 상상해 보자. 이 유권자 중 일부가 인접 선거구에 포함되도록 경계를 조정하면 그 정당은 이전에는 승산이 없었던 선거에서도 이길 수 있게 될 것이다. 유권자들의 정치적 선호가 충분히 안정적으로 유지된다면 이러한 재배치를 통해 정당은 새로운 지지자를 단 한 명도 끌어들이지 않고 추가 의석을 확보할 수 있을 것이다.\n\n이러한 방식은 겉보기에는 효율적이지만 그 이면에는 취약성이 숨어 있다. 정당은 불필요해 보였던 표를 다른 선거구로 넘기면서 여론이 불리하게 바뀔 때 자신을 보호해 주던 여유분도 일부 포기하게 된다. 정당에 대한 불만이 광범위하게 퍼진다면 새롭게 경합 지역이 된 선거구 여러 곳을 동시에 상대 정당에 내줄 수도 있다. 심지어 과거의 텃밭 중 일부마저 위태로워질 수 있다. 이러한 방식을 매력적으로 보이게 했던 선거구별 득표 격차의 유사성 바로 그 자체가 수많은 후보를 공통의 위험에 노출하는 것이다.\n\n선거구 전역에서 유권자들의 선호가 일률적으로 바뀌는 경우는 드물다는 반론이 있을 수 있다. 실제로 지역적 여건이 특정 후보들을 더 광범위한 정치적 흐름의 영향으로부터 보호할 수도 있다. 그러나 어느 곳에서 그러한 예외가 나타날지 정확하게 예측해야만 계산이 맞아떨어지는 정당에는 이러한 단서가 별다른 위안이 되지 못한다. 지지표의 여유분을 여러 지역에 철저히 분산했을수록 판단 착오를 감당할 여지는 줄어들 수 있다.\n\n따라서 제안된 선거구 지도의 장점은 부분적으로 어떤 범위의 정치적 상황을 상정하여 평가하느냐에 달려 있다. 유리한 여건에서 탁월한 성과를 약속하는 선거구 지도라도 경계를 정할 당시에는 발생 가능성이 너무 낮아 진지하게 고려할 필요가 없어 보였던 상황에서 놀라울 정도로 취약한 것으로 드러날 수 있다.",
+        "vocab": [
+            [
+                "prevailing",
+                "현재 지배적인, 일반적인"
+            ],
+            [
+                "withstand",
+                "견디다, 버텨 내다"
+            ],
+            [
+                "constituencies",
+                "선거구, 지역구"
+            ],
+            [
+                "relinquishing",
+                "포기하는 것, 내주는 것"
+            ],
+            [
+                "superfluous",
+                "필요 이상의, 여분의"
+            ],
+            [
+                "precarious",
+                "불안정한, 위태로운"
+            ],
+            [
+                "insulate",
+                "외부의 영향으로부터 보호하다"
+            ],
+            [
+                "latitude",
+                "재량, 허용 범위, 여지"
+            ]
+        ],
+        "grammar": [
+            [
+                "the more districts it can arrange to win, the greater its political security",
+                "the + 비교급, the + 비교급 구문으로 두 요소의 비례 관계를 나타낸다. 후반부에서는 is가 생략되어 있다."
+            ],
+            [
+                "Provided that electoral preferences remained sufficiently stable",
+                "Provided that은 ~라는 조건하에라는 뜻의 조건 접속사다. 여기서는 과거형 remained와 주절의 would가 결합해 가정적인 상황을 설정한다."
+            ],
+            [
+                "The very similarity of the margins that made the arrangement attractive",
+                "very가 명사 similarity를 강조하여 바로 그 유사성이라는 의미를 만든다. 관계대명사 that이 이끄는 절은 해당 방식을 매력적으로 만든 유사성을 설명한다."
+            ],
+            [
+                "appeared too remote to warrant serious consideration",
+                "too + 형용사 + to부정사 구문이다. 여기서 remote는 가능성이 희박하다는 뜻이며, 진지한 검토가 필요할 만큼 가능성이 높지 않았다는 의미다."
+            ]
+        ],
+        "question": "Which of the following can most reasonably be inferred about a party seeking to minimize its exposure to an unexpectedly broad decline in public support?",
+        "options": [
+            "It should distribute its supporters so as to obtain the narrowest possible winning margin in every attainable district.",
+            "It may rationally accept fewer expected victories in exchange for retaining substantial margins in selected districts.",
+            "It should regard the concentration of supporters in existing strongholds as inherently wasteful under all electoral conditions.",
+            "It can safely disregard a nationwide decline in support whenever local electoral preferences exhibit some variation.",
+            "It must increase its total share of the electorate before any redistribution of electoral boundaries can improve its security."
+        ],
+        "answer": 1,
+        "explanation": "정답은 ②이다. 지문에 따르면 지지표를 여러 선거구에 분산하면 평상시 확보할 수 있는 의석은 늘어나지만, 전반적인 여론 악화가 발생했을 때 여러 선거구를 동시에 잃을 위험도 커진다. 따라서 위험을 줄이려는 정당이라면 예상 의석수 일부를 포기하더라도 특정 선거구의 득표 여유를 유지할 수 있다. ①은 평상시의 의석 극대화 전략을 위험 최소화 전략과 혼동한다. ④는 지역별 차이가 존재하면 광범위한 여론 변화에 따른 위험이 사라진다고 과장한다.",
+        "excerpt": ""
+    }
+]
